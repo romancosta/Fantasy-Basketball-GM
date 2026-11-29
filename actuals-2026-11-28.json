@@ -1,0 +1,53 @@
+{
+ "date": "2026-11-28",
+ "final": false,
+ "period": 6,
+ "teams": {
+  "24": {
+   "day": 207.0,
+   "players": {
+    "AJ Dybantsa": {
+     "bench": false,
+     "pts": 48.0
+    },
+    "Amen Thompson": {
+     "bench": false,
+     "pts": 52.0
+    },
+    "Pascal Siakam": {
+     "bench": false,
+     "pts": 33.0
+    },
+    "Reed Sheppard": {
+     "bench": false,
+     "pts": 30.0
+    },
+    "VJ Edgecombe": {
+     "bench": false,
+     "pts": 44.0
+    }
+   },
+   "total": 1526.0
+  },
+  "31": {
+   "day": 163.0,
+   "players": {
+    "Alperen Sengun": {
+     "bench": false,
+     "pts": 56.0
+    },
+    "Michael Porter Jr.": {
+     "bench": false,
+     "pts": 50.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "bench": false,
+     "pts": 57.0
+    }
+   },
+   "total": 1654.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}

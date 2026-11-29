@@ -1,0 +1,94 @@
+{
+ "date": "2026-11-29",
+ "me": 31,
+ "opp": 24,
+ "period": 6,
+ "teams": {
+  "24": {
+   "day": 251.2,
+   "players": {
+    "Ausar Thompson": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 44.0,
+     "rest": 0.015
+    },
+    "Derrick White": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 32.4,
+     "rest": 0.148
+    },
+    "Jaden McDaniels": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 46.4,
+     "rest": 0.0
+    },
+    "Victor Wembanyama": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 84.3,
+     "rest": 0.013
+    },
+    "Walker Kessler": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 44.0,
+     "rest": 0.139
+    }
+   },
+   "week": 1777.2
+  },
+  "31": {
+   "day": 297.6,
+   "players": {
+    "Ayo Dosunmu": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 40.9,
+     "rest": 0.0
+    },
+    "Brandon Ingram": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 47.3,
+     "rest": 0.0
+    },
+    "Damian Lillard": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    },
+    "Domantas Sabonis": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 60.0,
+     "rest": 0.028
+    },
+    "Donovan Clingan": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 49.6,
+     "rest": 0.0
+    },
+    "Jamal Murray": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 59.1,
+     "rest": 0.013
+    },
+    "Jusuf Nurkic": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 40.6,
+     "rest": 0.0
+    }
+   },
+   "week": 1951.6
+  }
+ },
+ "version": 2,
+ "win_prob": 0.962
+}
