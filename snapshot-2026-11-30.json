@@ -29,13 +29,19 @@
    "week": 1581.4
   },
   "31": {
-   "day": 289.1,
+   "day": 326.1,
    "players": {
     "Alperen Sengun": {
      "avail": 1.0,
      "lineup": true,
      "proj": 67.4,
      "rest": 0.014
+    },
+    "Coby White": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 37.0,
+     "rest": 0.0
     },
     "Domantas Sabonis": {
      "avail": 1.0,
@@ -62,9 +68,9 @@
      "rest": 0.0
     }
    },
-   "week": 1560.8
+   "week": 1634.7
   }
  },
  "version": 2,
- "win_prob": 0.45675
+ "win_prob": 0.571
 }
