@@ -1,0 +1,70 @@
+{
+ "date": "2026-11-30",
+ "me": 31,
+ "opp": 30,
+ "period": 7,
+ "teams": {
+  "30": {
+   "day": 121.9,
+   "players": {
+    "Ajay Mitchell": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 40.4,
+     "rest": 0.0
+    },
+    "De'Andre Hunter": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 30.0,
+     "rest": 0.114
+    },
+    "Trae Young": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 51.5,
+     "rest": 0.0
+    }
+   },
+   "week": 1581.4
+  },
+  "31": {
+   "day": 289.1,
+   "players": {
+    "Alperen Sengun": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 67.4,
+     "rest": 0.014
+    },
+    "Domantas Sabonis": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 53.7,
+     "rest": 0.139
+    },
+    "Jamal Murray": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 52.2,
+     "rest": 0.118
+    },
+    "Michael Porter Jr.": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 47.9,
+     "rest": 0.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 68.0,
+     "rest": 0.0
+    }
+   },
+   "week": 1560.8
+  }
+ },
+ "version": 2,
+ "win_prob": 0.45675
+}

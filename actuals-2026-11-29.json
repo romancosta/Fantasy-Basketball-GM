@@ -1,0 +1,65 @@
+{
+ "date": "2026-11-29",
+ "final": true,
+ "period": 6,
+ "teams": {
+  "24": {
+   "day": 288.0,
+   "players": {
+    "Ausar Thompson": {
+     "bench": false,
+     "pts": 50.0
+    },
+    "Derrick White": {
+     "bench": false,
+     "pts": 43.0
+    },
+    "Jaden McDaniels": {
+     "bench": false,
+     "pts": 17.0
+    },
+    "Victor Wembanyama": {
+     "bench": false,
+     "pts": 114.0
+    },
+    "Walker Kessler": {
+     "bench": false,
+     "pts": 64.0
+    }
+   },
+   "total": 1814.0
+  },
+  "31": {
+   "day": 370.0,
+   "players": {
+    "Ayo Dosunmu": {
+     "bench": false,
+     "pts": 76.0
+    },
+    "Brandon Ingram": {
+     "bench": false,
+     "pts": 35.0
+    },
+    "Domantas Sabonis": {
+     "bench": false,
+     "pts": 77.0
+    },
+    "Donovan Clingan": {
+     "bench": false,
+     "pts": 59.0
+    },
+    "Jamal Murray": {
+     "bench": false,
+     "pts": 43.0
+    },
+    "Jusuf Nurkic": {
+     "bench": false,
+     "pts": 80.0
+    }
+   },
+   "total": 2022.0
+  }
+ },
+ "version": 2,
+ "winner": 31
+}
