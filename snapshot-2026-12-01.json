@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-01",
+ "me": 31,
+ "opp": 30,
+ "period": 7,
+ "teams": {
+  "30": {
+   "day": 431.1,
+   "players": {
+    "Davion Mitchell": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 42.6,
+     "rest": 0.0
+    },
+    "Donovan Mitchell": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 58.0,
+     "rest": 0.0
+    },
+    "Jalen Brunson": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 56.2,
+     "rest": 0.013
+    },
+    "Jalen Johnson": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 65.5,
+     "rest": 0.016
+    },
+    "Jalen Smith": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 40.1,
+     "rest": 0.0
+    },
+    "Jarrett Allen": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 46.0,
+     "rest": 0.0
+    },
+    "OG Anunoby": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 40.6,
+     "rest": 0.015
+    },
+    "Rudy Gobert": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 40.0,
+     "rest": 0.066
+    },
+    "Ty Jerome": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 42.1,
+     "rest": 0.156
+    }
+   },
+   "week": 1475.1
+  },
+  "31": {
+   "day": 338.8,
+   "players": {
+    "Alperen Sengun": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 67.3,
+     "rest": 0.014
+    },
+    "Ayo Dosunmu": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 41.7,
+     "rest": 0.012
+    },
+    "Brandon Ingram": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 45.7,
+     "rest": 0.014
+    },
+    "Darryn Peterson": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 41.6,
+     "rest": 0.0
+    },
+    "Donovan Clingan": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 49.9,
+     "rest": 0.0
+    },
+    "Jusuf Nurkic": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 44.5,
+     "rest": 0.0
+    },
+    "LeBron James": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.1,
+     "rest": 0.132
+    }
+   },
+   "week": 1584.3
+  }
+ },
+ "version": 2,
+ "win_prob": 0.69325
+}

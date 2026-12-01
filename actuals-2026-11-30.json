@@ -1,0 +1,53 @@
+{
+ "date": "2026-11-30",
+ "final": false,
+ "period": 7,
+ "teams": {
+  "30": {
+   "day": 16.0,
+   "players": {
+    "Ajay Mitchell": {
+     "bench": true,
+     "pts": 47.0
+    },
+    "De'Andre Hunter": {
+     "bench": false,
+     "pts": 16.0
+    },
+    "Trae Young": {
+     "bench": true,
+     "pts": 58.0
+    }
+   },
+   "total": 16.0
+  },
+  "31": {
+   "day": 267.0,
+   "players": {
+    "Alperen Sengun": {
+     "bench": false,
+     "pts": 67.0
+    },
+    "Coby White": {
+     "bench": false,
+     "pts": 48.0
+    },
+    "Domantas Sabonis": {
+     "bench": false,
+     "pts": 28.0
+    },
+    "Michael Porter Jr.": {
+     "bench": false,
+     "pts": 57.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "bench": false,
+     "pts": 67.0
+    }
+   },
+   "total": 267.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}
