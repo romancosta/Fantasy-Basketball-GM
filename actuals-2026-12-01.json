@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-01",
+ "final": false,
+ "period": 7,
+ "teams": {
+  "30": {
+   "day": 449.0,
+   "players": {
+    "Davion Mitchell": {
+     "bench": false,
+     "pts": 45.0
+    },
+    "Donovan Mitchell": {
+     "bench": false,
+     "pts": 48.0
+    },
+    "Ja Morant": {
+     "bench": false,
+     "pts": 32.0
+    },
+    "Jalen Brunson": {
+     "bench": false,
+     "pts": 58.0
+    },
+    "Jalen Johnson": {
+     "bench": false,
+     "pts": 72.0
+    },
+    "Jalen Smith": {
+     "bench": false,
+     "pts": 40.0
+    },
+    "Jarrett Allen": {
+     "bench": false,
+     "pts": 50.0
+    },
+    "OG Anunoby": {
+     "bench": false,
+     "pts": 38.0
+    },
+    "Rudy Gobert": {
+     "bench": false,
+     "pts": 63.0
+    },
+    "Ty Jerome": {
+     "bench": false,
+     "pts": 35.0
+    }
+   },
+   "total": 465.0
+  },
+  "31": {
+   "day": 372.0,
+   "players": {
+    "Alperen Sengun": {
+     "bench": false,
+     "pts": 72.0
+    },
+    "Ayo Dosunmu": {
+     "bench": false,
+     "pts": 20.0
+    },
+    "Brandon Ingram": {
+     "bench": false,
+     "pts": 60.0
+    },
+    "Darryn Peterson": {
+     "bench": false,
+     "pts": 53.0
+    },
+    "Donovan Clingan": {
+     "bench": false,
+     "pts": 76.0
+    },
+    "Jusuf Nurkic": {
+     "bench": false,
+     "pts": 37.0
+    },
+    "LeBron James": {
+     "bench": false,
+     "pts": 54.0
+    }
+   },
+   "total": 639.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}

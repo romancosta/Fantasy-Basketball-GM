@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-02",
+ "me": 31,
+ "opp": 30,
+ "period": 7,
+ "teams": {
+  "30": {
+   "day": 302.9,
+   "players": {
+    "Ajay Mitchell": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 40.6,
+     "rest": 0.0
+    },
+    "De'Andre Hunter": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 33.1,
+     "rest": 0.0
+    },
+    "Jalen Brunson": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 53.2,
+     "rest": 0.066
+    },
+    "Jalen Johnson": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 53.2,
+     "rest": 0.203
+    },
+    "OG Anunoby": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 40.4,
+     "rest": 0.015
+    },
+    "Rudy Gobert": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 40.7,
+     "rest": 0.066
+    },
+    "Ty Jerome": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 41.6,
+     "rest": 0.156
+    }
+   },
+   "week": 1493.1
+  },
+  "31": {
+   "day": 353.8,
+   "players": {
+    "Ayo Dosunmu": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 35.0,
+     "rest": 0.155
+    },
+    "Brandon Ingram": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 44.1,
+     "rest": 0.069
+    },
+    "Domantas Sabonis": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 61.0,
+     "rest": 0.0
+    },
+    "Jamal Murray": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 59.2,
+     "rest": 0.0
+    },
+    "LeBron James": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 38.3,
+     "rest": 0.309
+    },
+    "Michael Porter Jr.": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.3,
+     "rest": 0.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 67.9,
+     "rest": 0.0
+    }
+   },
+   "week": 1666.9
+  }
+ },
+ "version": 2,
+ "win_prob": 0.8035
+}

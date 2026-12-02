@@ -1,10 +1,11 @@
 {
  "4395625": {
-  "est": "2026-12-03",
+  "est": "2026-12-02",
   "name": "RJ Barrett"
  },
  "6606": {
   "est": "2026-12-01",
+  "lost": true,
   "name": "Damian Lillard"
  }
 }
