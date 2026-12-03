@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-02",
+ "final": false,
+ "period": 7,
+ "teams": {
+  "30": {
+   "day": 269.0,
+   "players": {
+    "Ajay Mitchell": {
+     "bench": false,
+     "pts": 28.0
+    },
+    "De'Andre Hunter": {
+     "bench": false,
+     "pts": 22.0
+    },
+    "Jalen Brunson": {
+     "bench": false,
+     "pts": 40.0
+    },
+    "Jalen Johnson": {
+     "bench": false,
+     "pts": 55.0
+    },
+    "OG Anunoby": {
+     "bench": false,
+     "pts": 81.0
+    },
+    "Ty Jerome": {
+     "bench": false,
+     "pts": 43.0
+    }
+   },
+   "total": 734.0
+  },
+  "31": {
+   "day": 317.0,
+   "players": {
+    "Ayo Dosunmu": {
+     "bench": false,
+     "pts": 27.0
+    },
+    "Domantas Sabonis": {
+     "bench": false,
+     "pts": 65.0
+    },
+    "Jamal Murray": {
+     "bench": false,
+     "pts": 67.0
+    },
+    "Michael Porter Jr.": {
+     "bench": false,
+     "pts": 67.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "bench": false,
+     "pts": 91.0
+    }
+   },
+   "total": 956.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}
