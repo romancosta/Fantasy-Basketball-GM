@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-04",
+ "final": false,
+ "period": 7,
+ "teams": {
+  "30": {
+   "day": 63.0,
+   "players": {
+    "Jalen Johnson": {
+     "bench": false,
+     "pts": 63.0
+    }
+   },
+   "total": 1086.0
+  },
+  "31": {
+   "day": 77.0,
+   "players": {
+    "Devin Vassell": {
+     "bench": false,
+     "pts": 20.0
+    },
+    "LeBron James": {
+     "bench": false,
+     "pts": 57.0
+    }
+   },
+   "total": 1150.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}
