@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-06",
+ "me": 31,
+ "opp": 30,
+ "period": 7,
+ "teams": {
+  "30": {
+   "day": 335.9,
+   "players": {
+    "Ajay Mitchell": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 40.2,
+     "rest": 0.0
+    },
+    "De'Andre Hunter": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 32.7,
+     "rest": 0.0
+    },
+    "Donovan Mitchell": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 57.7,
+     "rest": 0.0
+    },
+    "Jalen Brunson": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 56.4,
+     "rest": 0.0
+    },
+    "Jarrett Allen": {
+     "avail": 0.6,
+     "lineup": true,
+     "proj": 28.3,
+     "rest": 0.0
+    },
+    "OG Anunoby": {
+     "avail": 0.6,
+     "lineup": true,
+     "proj": 25.5,
+     "rest": 0.0
+    },
+    "Rudy Gobert": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 43.6,
+     "rest": 0.0
+    },
+    "Trae Young": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 51.5,
+     "rest": 0.0
+    }
+   },
+   "week": 1455.9
+  },
+  "31": {
+   "day": 424.3,
+   "players": {
+    "Alperen Sengun": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 68.4,
+     "rest": 0.0
+    },
+    "Brandon Ingram": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 47.4,
+     "rest": 0.0
+    },
+    "Darryn Peterson": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 42.4,
+     "rest": 0.0
+    },
+    "Domantas Sabonis": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 61.2,
+     "rest": 0.0
+    },
+    "Jamal Murray": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 59.5,
+     "rest": 0.0
+    },
+    "Josh Hart": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 37.3,
+     "rest": 0.0
+    },
+    "Kel'el Ware": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 39.4,
+     "rest": 0.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 68.7,
+     "rest": 0.0
+    }
+   },
+   "week": 1670.3
+  }
+ },
+ "version": 2,
+ "win_prob": 0.969
+}
