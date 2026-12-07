@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-07",
+ "me": 31,
+ "opp": 27,
+ "period": 8,
+ "teams": {
+  "27": {
+   "day": 333.8,
+   "players": {
+    "Day'Ron Sharpe": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 40.5,
+     "rest": 0.0
+    },
+    "Giannis Antetokounmpo": {
+     "avail": 0.6,
+     "lineup": true,
+     "proj": 49.9,
+     "rest": 0.0
+    },
+    "Immanuel Quickley": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 47.4,
+     "rest": 0.0
+    },
+    "Josh Giddey": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 49.2,
+     "rest": 0.0
+    },
+    "Julius Randle": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 52.8,
+     "rest": 0.0
+    },
+    "Trey Murphy III": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 44.7,
+     "rest": 0.0
+    },
+    "Yaxel Lendeborg": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 49.2,
+     "rest": 0.0
+    }
+   },
+   "week": 1425.7
+  },
+  "31": {
+   "day": 198.3,
+   "players": {
+    "Brandin Podziemski": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 40.1,
+     "rest": 0.0
+    },
+    "Jakob Poeltl": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 37.4,
+     "rest": 0.0
+    },
+    "Matas Buzelis": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 38.2,
+     "rest": 0.0
+    },
+    "Michael Porter Jr.": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.8,
+     "rest": 0.0
+    },
+    "Tre Jones": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 33.7,
+     "rest": 0.0
+    }
+   },
+   "week": 1331.5
+  }
+ },
+ "version": 2,
+ "win_prob": 0.36825
+}

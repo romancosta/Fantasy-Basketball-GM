@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-06",
+ "final": true,
+ "period": 7,
+ "teams": {
+  "30": {
+   "day": 408.0,
+   "players": {
+    "Ajay Mitchell": {
+     "bench": false,
+     "pts": 50.0
+    },
+    "De'Andre Hunter": {
+     "bench": false,
+     "pts": 75.0
+    },
+    "Donovan Mitchell": {
+     "bench": false,
+     "pts": 71.0
+    },
+    "Jalen Brunson": {
+     "bench": false,
+     "pts": 72.0
+    },
+    "Jarrett Allen": {
+     "bench": false,
+     "pts": 56.0
+    },
+    "Rudy Gobert": {
+     "bench": false,
+     "pts": 31.0
+    },
+    "Trae Young": {
+     "bench": false,
+     "pts": 53.0
+    }
+   },
+   "total": 1528.0
+  },
+  "31": {
+   "day": 466.0,
+   "players": {
+    "Alperen Sengun": {
+     "bench": false,
+     "pts": 98.0
+    },
+    "Brandon Ingram": {
+     "bench": false,
+     "pts": 68.0
+    },
+    "Darryn Peterson": {
+     "bench": false,
+     "pts": 51.0
+    },
+    "Domantas Sabonis": {
+     "bench": false,
+     "pts": 47.0
+    },
+    "Jamal Murray": {
+     "bench": false,
+     "pts": 40.0
+    },
+    "Josh Hart": {
+     "bench": false,
+     "pts": 48.0
+    },
+    "Kel'el Ware": {
+     "bench": false,
+     "pts": 36.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "bench": false,
+     "pts": 78.0
+    }
+   },
+   "total": 1712.0
+  }
+ },
+ "version": 2,
+ "winner": 31
+}
