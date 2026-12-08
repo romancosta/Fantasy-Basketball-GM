@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-08",
+ "me": 31,
+ "opp": 27,
+ "period": 8,
+ "teams": {
+  "27": {
+   "day": 100.8,
+   "players": {
+    "Cam Spencer": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 35.3,
+     "rest": 0.0
+    },
+    "Dyson Daniels": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 47.9,
+     "rest": 0.0
+    },
+    "Kris Murray": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 17.5,
+     "rest": 0.0
+    }
+   },
+   "week": 1310.7
+  },
+  "31": {
+   "day": 135.8,
+   "players": {
+    "Devin Vassell": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 34.2,
+     "rest": 0.0
+    },
+    "Julian Champagnie": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 29.6,
+     "rest": 0.0
+    },
+    "Neemias Queta": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 36.9,
+     "rest": 0.0
+    },
+    "Payton Pritchard": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 35.1,
+     "rest": 0.0
+    }
+   },
+   "week": 1358.4
+  }
+ },
+ "version": 2,
+ "win_prob": 0.591
+}

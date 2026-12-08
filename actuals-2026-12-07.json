@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-07",
+ "final": false,
+ "period": 8,
+ "teams": {
+  "27": {
+   "day": 232.0,
+   "players": {
+    "Day'Ron Sharpe": {
+     "bench": false,
+     "pts": 36.0
+    },
+    "Immanuel Quickley": {
+     "bench": false,
+     "pts": 37.0
+    },
+    "Julius Randle": {
+     "bench": false,
+     "pts": 65.0
+    },
+    "Saddiq Bey": {
+     "bench": false,
+     "pts": 22.0
+    },
+    "Trey Murphy III": {
+     "bench": false,
+     "pts": 34.0
+    },
+    "Yaxel Lendeborg": {
+     "bench": false,
+     "pts": 38.0
+    }
+   },
+   "total": 232.0
+  },
+  "31": {
+   "day": 219.0,
+   "players": {
+    "Brandin Podziemski": {
+     "bench": false,
+     "pts": 41.0
+    },
+    "Jakob Poeltl": {
+     "bench": false,
+     "pts": 65.0
+    },
+    "Matas Buzelis": {
+     "bench": false,
+     "pts": 22.0
+    },
+    "Michael Porter Jr.": {
+     "bench": false,
+     "pts": 47.0
+    },
+    "Tre Jones": {
+     "bench": false,
+     "pts": 44.0
+    }
+   },
+   "total": 219.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}
