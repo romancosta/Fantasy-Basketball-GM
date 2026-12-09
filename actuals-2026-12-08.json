@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-08",
+ "final": false,
+ "period": 8,
+ "teams": {
+  "27": {
+   "day": 111.0,
+   "players": {
+    "Cam Spencer": {
+     "bench": false,
+     "pts": 51.0
+    },
+    "Dyson Daniels": {
+     "bench": false,
+     "pts": 50.0
+    },
+    "Kris Murray": {
+     "bench": false,
+     "pts": 10.0
+    }
+   },
+   "total": 343.0
+  },
+  "31": {
+   "day": 144.0,
+   "players": {
+    "Devin Vassell": {
+     "bench": false,
+     "pts": 46.0
+    },
+    "Julian Champagnie": {
+     "bench": false,
+     "pts": 27.0
+    },
+    "Neemias Queta": {
+     "bench": false,
+     "pts": 29.0
+    },
+    "Payton Pritchard": {
+     "bench": false,
+     "pts": 42.0
+    }
+   },
+   "total": 363.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}
