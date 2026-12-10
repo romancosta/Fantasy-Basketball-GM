@@ -492,6 +492,9 @@ def main(argv=None):
     sub.add_parser("pretip", help="lineup check before today's games lock (quiet when nothing to do)")
     p = sub.add_parser("evening", help="after tonight's tips: streaming moves for the next game day (quiet when none)")
     p.add_argument("--n", type=int, default=3)
+    p = sub.add_parser("stream", help="week projection that assumes each team keeps streaming at its recent rate")
+    p.add_argument("--fill-us", type=float, help="override our fill rate (1 = every open streaming spot, every day)")
+    p.add_argument("--fill-them", type=float, help="override the opponent's fill rate")
     sub.add_parser("accuracy", help="how much projected-vs-actual data has been captured")
     p = sub.add_parser("watchdog", help="check that last night's state was committed (needs git only)")
     p.add_argument("--branch", default="nightly-state")
@@ -508,6 +511,8 @@ def main(argv=None):
         from . import report   # imports this module, so load it lazily
         if a.cmd == "pretip":
             from .pretip import cmd_pretip as cmd
+        elif a.cmd == "stream":
+            from .streaming import cmd_stream as cmd
         elif a.cmd == "evening":
             from .evening import cmd_evening as cmd
         else:

@@ -3,6 +3,10 @@
 Notable changes to the nightly report and tooling. Newest first.
 
 ## Unreleased
+- `fbgm stream`: streaming-aware week projection. Measures how often each team has filled its streaming spots over the
+  last 10 game days (recent days weigh more) and what its streamers scored, then projects both teams streaming at that
+  rate for the rest of the matchup (core lineup + streamers, limited by open starting slots). Spots: ours 4, others 3
+  (`stream_spots`). `--fill-us` / `--fill-them` override the rate for what-ifs. Not in the nightly report yet.
 - Fix: playoff seeding ties follow the league's `playoffSeedingRule` from ESPN (now points scored; it was
   hard-coded as fewer points against). The League footnote names the rule in use.
 - Streaming like The Godfather (from his transaction history and a 21-day simulation on our roster): core = the top 9 by rate,

@@ -90,6 +90,15 @@ POLICY = {
     # simulations. A loss is decided when we get that upside (i.e. even our best moves) and still win
     # no more than decided_loss.
     "upside_streamers": 2,
+    # Streaming-aware projection (fbgm stream): look back this many game days (recent days weigh double every
+    # halflife days) to see how often each team fills its streaming spots and what the streamers score. Spots per
+    # team id (ours 4, i.e. 8 core; everyone else 3 like The Godfather). A team's own FP/start counts against
+    # stream_prior_starts "starts" of what the free-agent pool offers that night.
+    "stream_window_days": 10,
+    "stream_halflife_days": 3,
+    "stream_spots": {31: 4},
+    "stream_spots_default": 3,
+    "stream_prior_starts": 6,
     # Back-to-back rest: from this season and last, each player's healthy back-to-backs (he played the games
     # either side) and which leg he sat. Chance to sit a leg = (sat + prior_games * base) / (b2bs + prior_games).
     "rest_seasons": 2,
