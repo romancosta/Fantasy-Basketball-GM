@@ -53,7 +53,7 @@ class ScoringPeriodSync(unittest.TestCase):
                                   status_period=2)
         with mock.patch.object(espn, "league", fake_league), mock.patch.object(espn, "players", lambda **kw: []), \
                 mock.patch.object(espn, "pro_schedule", pro_schedule), \
-                mock.patch.object(League, "apply_rest_rulings", lambda self: None):
+                mock.patch.object(League, "apply_injury_outlooks", lambda self: None):
             lg = League(today)
         return lg, calls
 

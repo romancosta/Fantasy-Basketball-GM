@@ -3,6 +3,9 @@
 Notable changes to the nightly report and tooling. Newest first.
 
 ## Unreleased
+- Injury outlook from news: ESPN's OUT no longer zeroes a player for good. A one-game ruling sits him that game only, a
+  return estimate until that date, and only long, undated or season-ending absences stay OUT (also for free agents worth
+  streaming). The News section shows each flagged matchup player's outlook. ESPN's own flag still drives IR rules.
 - Fix: playoff seeding ties follow the league's `playoffSeedingRule` from ESPN (now points scored; it was
   hard-coded as fewer points against). The League footnote names the rule in use.
 - Streaming like The Godfather (from his transaction history and a 21-day simulation on our roster): core = the top 9 by rate,

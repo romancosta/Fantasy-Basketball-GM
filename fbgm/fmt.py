@@ -1,6 +1,11 @@
 """Small formatting helpers shared by the CLI and the report."""
 
 
+def espn_status(pl):
+    """ESPN's own injury flag (the model may soften .injury from the player's news)."""
+    return getattr(pl, "espn_injury", None) or pl.injury
+
+
 def f1(x):
     return "-" if x is None else f"{x:.1f}"
 

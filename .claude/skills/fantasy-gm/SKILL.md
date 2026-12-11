@@ -35,7 +35,9 @@ Global flags (before the command): `--fresh` (skip 5-min cache), `--mode aggress
 ## How values are computed
 - **Rate** = rest-of-season FP/G: current-season average shrunk toward a prior
   (mean of ESPN projection and last season), weight = games / (games + 8). Early-season rates lean on the prior.
-- **Expected** = rate x availability (OUT 0, DTD 0.6, DOUBTFUL 0.25).
+- **Expected** = rate x availability (OUT 0, DTD 0.6, DOUBTFUL 0.25), after the injury outlook below.
+- **ESPN's OUT is flaky**: it shows OUT for a one-game ruling just as for a long absence. Never assume OUT means out for
+  long; read the player's latest news (the same Rotowire blurbs the ESPN app shows).
 - **SOS (matchup strength)** = how players at the same position group (G/F/C) score vs each NBA opponent relative
   to their own rate, last 30 days, shrunk toward neutral. >1 easier, <1 tougher; averaged over a player's remaining
   games this week. It's a **tiebreaker only**, not baked into the rate or week projection.
@@ -105,9 +107,15 @@ Prints the finished report in markdown, including two overview sentences generat
   he sat. Chance to sit a leg = (sat + 5 x 5%) / (B2Bs + 5). It multiplies his expected FP on that night in every
   projection (lineups, moves, win chance), so e.g. LeBron on the Sunday of a Sun-Mon pair is discounted for the
   matchup's final day.
-- **One-game rulings**: ESPN marks a player OUT when he's ruled out of a single game ("ruled out for Wednesday's
-  game"), which would zero his week. Latest news like that makes him sit that day only: active after a rest night,
-  day-to-day after an injury ruling.
+- **Injury outlook** (`League.injury_outlook`, every rostered player and free agents rated 30+ who ESPN flags): the
+  latest news decides how long he is out, not the flag. Ruled out of a named game ("ruled out for Thursday's game",
+  "listed as out", "inactive list for") -> sits that day only, then day-to-day (active after a rest night). A return
+  estimate ("at least two more weeks", "re-evaluated in four weeks", "mid-January") -> sits until then, day-to-day after.
+  Season-ending news, "no timetable"/surgery wording, or injury news running back 10+ days with no estimate -> stays OUT.
+  OUT with nothing pointing long -> out for his next game only. Day-to-day/questionable without a ruling keeps ESPN's
+  odds. Days he sits count through `rest_chance`, so lineups, moves, win chance, pre-tip and look-ahead all use them.
+  ESPN's own flag stays in `espn_injury` for IR rules (IR open, activate-ready, pre-tip IR checks). The News section
+  shows the outlook for flagged players on both matchup rosters (🩹).
 - **Mondays**: separate "Week N final" (🏆/❌) and "Week N+1 preview" sections, plus a set-your-lineups reminder.
 - **Bench alert** (red): shown only when our bench scored while some of the 10 starting slots sat empty; the FP is
   what the best hindsight lineup would have added.

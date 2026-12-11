@@ -5,6 +5,7 @@ import os
 import re
 
 from . import health
+from .fmt import espn_status
 from .config import BENCH, IR, POLICY
 
 STATE_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "state")
@@ -120,7 +121,8 @@ MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", 
 WEEKDAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
 CONTEXT = r"(?:return|back|target|expect|re-?evaluat|re-?assess|available|debut|reappear|rejoin|miss|out|sidelined)"
 DURATION = re.compile(rf"\b(?:at least|about|around|roughly|approximately|another|next|for|up to)?\s*"
-                      rf"(\d+|{'|'.join(NUM)})(?:-\d+)?\s+(week|month)s?\b", re.I)
+                      rf"(\d+|{'|'.join(NUM)})(?:-(?:to-)?\w+|\s+to\s+\w+)?\s+(?:more\s+|additional\s+|extra\s+)?"
+                      rf"(week|month)s?\b", re.I)
 DATE = re.compile(rf"\b(early|mid|late)?[- ]?\b({'|'.join(MONTHS)})[a-z]*\.?(?:\s+(\d{{1,2}})\b)?", re.I)
 SOON = re.compile(r"return to practice|full[- ]contact|5-on-5|scrimmage|ramp(?:ing)? up|cleared|no restrictions|"
                   r"close to returning|nearing a return|could return|may return|set to return|expected to return|"
@@ -186,13 +188,13 @@ def ir_status(lg):
                 est = {**e, "headline": n["headline"], "published": _published(n)}
                 break
         # ESPN has already upgraded him from OUT while he still sits on IR: he is close.
-        upgraded = pl.injury not in ("OUT", "INJURY_RESERVE", "SUSPENSION")
+        upgraded = espn_status(pl) not in ("OUT", "INJURY_RESERVE", "SUSPENSION")
         prev = seen.get(str(pl.id), {})
         prev_est = dt.date.fromisoformat(prev["est"]) if prev.get("est") else None
         lost = None
         if not est or est.get("season"):
             if upgraded:
-                est = {"est": lg.today, "kind": "status", "soon": True, "headline": f"ESPN status now {pl.injury}",
+                est = {"est": lg.today, "kind": "status", "soon": True, "headline": f"ESPN status now {espn_status(pl)}",
                        "published": lg.today}
             else:
                 # No usable timeline now. If we had announced one, that is itself news (setback / season-ending).
