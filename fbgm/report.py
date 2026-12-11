@@ -166,6 +166,11 @@ def news_section(lg, me, opp):
             elif fresh:
                 head = item["headline"]
                 lines.append(f"- 📰 **{p.name}** ({tag}): {head if len(head) <= 140 else head[:137] + '...'}")
+    for p in sorted(lg.roster(opp), key=lambda p: -p.rate):
+        if p.lineup_slot == IR and getattr(p, "ir_back_from", None):
+            bumped = getattr(p, "bumped_for", None)
+            lines.append(f"- 🔁 **{p.name}** (opp, on IR, ESPN {espn_status(p).replace('_', '-').title()}): counted as active from "
+                         f"{p.ir_back_from:%a}" + (f", in place of {bumped.name}" if bumped else ""))
     if lines:
         print("\n## News")
         for line in lines:

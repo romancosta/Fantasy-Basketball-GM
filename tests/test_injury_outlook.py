@@ -3,7 +3,7 @@ import datetime as dt
 import unittest
 from collections import defaultdict
 
-from fbgm.config import AVAILABILITY
+from fbgm.config import AVAILABILITY, IR
 from fbgm.model import ET, League
 
 WED, THU, SAT, SUN = (dt.date(2026, 12, d) for d in (9, 10, 12, 13))
@@ -35,6 +35,7 @@ def make_lg(pl, news, today=WED):
     lg.players = {pl.id: pl}
     lg._news = {pl.id: news}
     lg._rest_watch = set()
+    lg.teams = {}
     return lg
 
 
@@ -95,6 +96,73 @@ class InjuryOutlook(unittest.TestCase):
     def test_low_rated_free_agents_keep_espn_flag(self):
         _, pl = self.outlook([item(WED, "Scrub (ankle) is out for Thursday's game.")], status="FREEAGENT", rate=20.0)
         self.assertEqual((pl.outlook, pl.injury), (None, "OUT"))
+
+
+class Q:
+    """A rostered player for the IR-return tests."""
+    _ids = 1000
+
+    def __init__(self, rate, slot=0, injury="ACTIVE", slots=(0, 1)):
+        Q._ids += 1
+        self.id, self.name, self.rate, self.lineup_slot, self.slots = Q._ids, f"Q{Q._ids}", rate, slot, set(slots)
+        self.injury = self.espn_injury = injury
+        self.pro_team, self.status, self.basis = 1, "ONTEAM", None
+        self.out_until = self.outlook = self.ir_back_from = self.bumped_from = None
+
+    @property
+    def availability(self):
+        return AVAILABILITY[self.injury]
+
+    @property
+    def expected(self):
+        return self.rate * self.availability
+
+
+class OpponentIrReturns(unittest.TestCase):
+    """An opponent's IR player whose injury is short-term counts as likely to be activated."""
+
+    def lg(self, opp, mine=()):
+        lg = make_lg(Q(1), [])
+        lg.players = {p.id: p for p in list(opp) + list(mine)}
+        lg._news = {p.id: [] for p in lg.players.values()}
+        lg.teams = {31: {}, 27: {}}
+        lg.rosters = {31: list(mine), 27: list(opp)}
+        lg.roster = lambda tid=None: lg.rosters[tid or 31]
+        lg.slots, lg.active_max = [0, 1], 3
+        return lg
+
+    def test_day_to_day_star_on_ir_replaces_the_weakest_active_player(self):
+        star = Q(80, slot=IR, injury="DAY_TO_DAY")
+        a, b, weak = Q(50), Q(45), Q(30)
+        lg = self.lg([a, b, weak, star])
+        lg.apply_injury_outlooks()
+        self.assertEqual((star.ir_back_from, weak.bumped_from), (WED, WED))
+        total, lineup = lg.day_projection(lg.roster(27), THU)
+        self.assertEqual(set(lineup), {star, a})            # 80 x 0.6 = 48 beats 45; the bumped player is gone
+        self.assertAlmostEqual(total, 98.0)
+
+    def test_long_absence_on_ir_stays_out(self):
+        star = Q(80, slot=IR, injury="OUT")
+        lg = self.lg([Q(50), Q(45), star])
+        lg._news[star.id] = [item(WED, "Star (knee) will miss the rest of the season.")]
+        lg.apply_injury_outlooks()
+        self.assertIsNone(star.ir_back_from)
+
+    def test_dated_return_counts_from_that_date_and_uses_an_open_spot(self):
+        star = Q(80, slot=IR, injury="OUT")
+        a = Q(50)
+        lg = self.lg([a, star])                             # one open active spot: nobody is bumped
+        lg._news[star.id] = [item(WED, "Star (ankle) is expected to miss about two weeks.")]
+        lg.apply_injury_outlooks()
+        self.assertEqual(star.ir_back_from, WED + dt.timedelta(days=14))
+        self.assertIsNone(a.bumped_from)
+        self.assertNotIn(star, lg.day_projection(lg.roster(27), THU)[1])
+
+    def test_our_own_ir_is_left_alone(self):
+        mine = Q(80, slot=IR, injury="DAY_TO_DAY")
+        lg = self.lg([Q(50)], mine=[Q(40), mine])
+        lg.apply_injury_outlooks()
+        self.assertIsNone(mine.ir_back_from)
 
 
 if __name__ == "__main__":

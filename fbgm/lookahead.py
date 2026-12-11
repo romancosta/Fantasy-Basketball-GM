@@ -56,4 +56,4 @@ def opponents_by_week(schedule, me, period, weeks):
 
 
 def active_roster(lg, tid=None):
-    return [p for p in lg.roster(tid) if p.lineup_slot != IR]
+    return [p for p in lg.roster(tid) if p.lineup_slot != IR or getattr(p, "ir_back_from", None)]

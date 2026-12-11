@@ -3,6 +3,8 @@
 Notable changes to the nightly report and tooling. Newest first.
 
 ## Unreleased
+- Opponent IR returns: another team's IR player with a short-term outlook now counts as active from his return date
+  (in place of their weakest player), so stashed-then-activated stars no longer inflate our win chance.
 - Injury outlook from news: ESPN's OUT no longer zeroes a player for good. A one-game ruling sits him that game only, a
   return estimate until that date, and only long, undated or season-ending absences stay OUT (also for free agents worth
   streaming). The News section shows each flagged matchup player's outlook. ESPN's own flag still drives IR rules.
