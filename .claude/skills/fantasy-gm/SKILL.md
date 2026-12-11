@@ -116,6 +116,11 @@ Prints the finished report in markdown, including two overview sentences generat
   odds. Days he sits count through `rest_chance`, so lineups, moves, win chance, pre-tip and look-ahead all use them.
   ESPN's own flag stays in `espn_injury` for IR rules (IR open, activate-ready, pre-tip IR checks). The News section
   shows the outlook for flagged players on both matchup rosters (🩹).
+- **Opponent IR returns** (`League.mark_ir_returns`): an opponent can activate an IR player any day (The Godfather parked
+  day-to-day Giannis and Giddey on IR to stream with the open spots, then activated both, swinging week 8 from ~80% to
+  ~28%). Every other team's IR player counts from his return date unless his outlook is long/season-ending (or he is
+  OUT with no news); he fills an open active spot, else replaces that team's lowest-rated active player if better. His
+  availability still applies. Projections, win chance and look-ahead use it; News shows 🔁 lines for the opponent.
 - **Mondays**: separate "Week N final" (🏆/❌) and "Week N+1 preview" sections, plus a set-your-lineups reminder.
 - **Bench alert** (red): shown only when our bench scored while some of the 10 starting slots sat empty; the FP is
   what the best hindsight lineup would have added.

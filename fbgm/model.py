@@ -31,6 +31,8 @@ class Player:
         self.espn_injury = self.injury                 # ESPN's own flag; .injury may be softened by the injury outlook
         self.out_until = None                          # first date he can play when the outlook gives a short/dated absence
         self.outlook = None                            # League.injury_outlook result, for reports
+        self.ir_back_from = None                       # opponent IR player expected to be activated from this date
+        self.bumped_from = None                        # opponent active player who loses his spot to that activation
         self.status = entry.get("status")              # ONTEAM / FREEAGENT / WAIVERS
         self.team_id = entry.get("onTeamId", 0)
         self.owned = p.get("ownership", {}).get("percentOwned", 0.0)
@@ -176,6 +178,7 @@ class League:
         counts = settings["rosterSettings"]["lineupSlotCounts"]
         self.slots = [int(s) for s, c in counts.items() for _ in range(c) if int(s) not in (BENCH, IR)]
         self.ir_slots = counts.get(str(IR), 0)
+        self.active_max = len(self.slots) + counts.get(str(BENCH), 0)
         self.acq = settings["acquisitionSettings"]
         self._schedule()
         self._sync_scoring_period()
@@ -276,7 +279,11 @@ class League:
         slots = list(self.slots)
         cands = []
         for pl in roster:
-            if pl.lineup_slot == IR or not self.plays(pl, day) or pl.expected <= 0:
+            if pl.lineup_slot == IR and not (getattr(pl, "ir_back_from", None) and day >= pl.ir_back_from):
+                continue
+            if getattr(pl, "bumped_from", None) and day >= pl.bumped_from:
+                continue
+            if not self.plays(pl, day) or pl.expected <= 0:
                 continue
             if avail.get(pl, day) > day:
                 continue
@@ -325,7 +332,7 @@ class League:
     def _starts(self, tid, upside):
         """[(FP rate, chance he plays)] for each remaining start in tid's best daily lineups. upside: every
         player who isn't OUT plays, at the better of rate and form, and the team streams free agents."""
-        roster = [p for p in self.roster(tid) if p.lineup_slot != IR]
+        roster = [p for p in self.roster(tid) if p.lineup_slot != IR or p.ir_back_from]
         fas = sorted((p for p in self.free_agents if p.status == "FREEAGENT"
                       and p.availability >= POLICY["add_min_availability"] and p.gp > 0), key=lambda p: -p.form)
         out = []
@@ -561,6 +568,35 @@ class League:
             pl.out_until = o["until"]
             if pl.espn_injury in ("OUT", "INJURY_RESERVE") or o["kind"] == "game":
                 pl.injury = "ACTIVE" if o.get("rest") else "DAY_TO_DAY"
+        self.mark_ir_returns()
+
+    def mark_ir_returns(self):
+        """An opponent can move an IR player back to his active roster any day (The Godfather parked Giannis and Giddey on
+        IR while day-to-day, streamed with the open spots, then activated both). An opponent's IR player counts from his
+        return date unless his outlook is long or season-ending (or he is OUT with no news): he takes an open active
+        spot, else the spot of that team's lowest-rated active player if he is better. His availability still applies.
+        Our own IR is ours to manage (IR watch), so it is left out."""
+        for tid in self.teams:
+            if tid == CONFIG["my_team_id"]:
+                continue
+            ros = self.roster(tid)
+            active = [p for p in ros if p.lineup_slot != IR]
+            open_spots = max(0, self.active_max - len(active))
+            for pl in sorted((p for p in ros if p.lineup_slot == IR), key=lambda p: -p.rate):
+                o = pl.outlook
+                if (o and o["kind"] in ("season", "long")) or (not o and pl.espn_injury in ("OUT", "INJURY_RESERVE")):
+                    continue
+                back = max(pl.out_until or self.today, self.today)
+                if open_spots:
+                    open_spots -= 1
+                else:
+                    cands = [p for p in active if not p.bumped_from]
+                    low = min(cands, key=lambda p: p.rate) if cands else None
+                    if low is None or low.rate >= pl.rate:
+                        continue
+                    low.bumped_from = back
+                    pl.bumped_for = low
+                pl.ir_back_from = back
 
     def rest_chance(self, pl, day):
         """Chance pl sits `day`: 1 if news has him ruled out of that game, else his back-to-back habit for
