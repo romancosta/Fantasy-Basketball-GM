@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-10",
+ "final": false,
+ "period": 8,
+ "teams": {
+  "27": {
+   "day": 600.0,
+   "players": {
+    "Darius Acuff Jr.": {
+     "bench": false,
+     "pts": 70.0
+    },
+    "Day'Ron Sharpe": {
+     "bench": false,
+     "pts": 43.0
+    },
+    "Deni Avdija": {
+     "bench": false,
+     "pts": 52.0
+    },
+    "Giannis Antetokounmpo": {
+     "bench": false,
+     "pts": 61.0
+    },
+    "Immanuel Quickley": {
+     "bench": false,
+     "pts": 63.0
+    },
+    "Joel Embiid": {
+     "bench": false,
+     "pts": 48.0
+    },
+    "Josh Giddey": {
+     "bench": false,
+     "pts": 50.0
+    },
+    "Julius Randle": {
+     "bench": false,
+     "pts": 67.0
+    },
+    "Kevin Durant": {
+     "bench": false,
+     "pts": 74.0
+    },
+    "Kyrie Irving": {
+     "bench": true,
+     "pts": 52.0
+    },
+    "Yaxel Lendeborg": {
+     "bench": false,
+     "pts": 72.0
+    }
+   },
+   "total": 943.0
+  },
+  "31": {
+   "day": 480.0,
+   "players": {
+    "Alperen Sengun": {
+     "bench": false,
+     "pts": 82.0
+    },
+    "Brandon Ingram": {
+     "bench": false,
+     "pts": 43.0
+    },
+    "Coby White": {
+     "bench": true,
+     "pts": 59.0
+    },
+    "Darryn Peterson": {
+     "bench": false,
+     "pts": 29.0
+    },
+    "Domantas Sabonis": {
+     "bench": false,
+     "pts": 36.0
+    },
+    "Donovan Clingan": {
+     "bench": false,
+     "pts": 43.0
+    },
+    "Jamal Murray": {
+     "bench": false,
+     "pts": 51.0
+    },
+    "Josh Hart": {
+     "bench": true,
+     "pts": 29.0
+    },
+    "Kel'el Ware": {
+     "bench": false,
+     "pts": 38.0
+    },
+    "LeBron James": {
+     "bench": false,
+     "pts": 32.0
+    },
+    "Michael Porter Jr.": {
+     "bench": false,
+     "pts": 64.0
+    },
+    "RJ Barrett": {
+     "bench": false,
+     "pts": 36.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "bench": false,
+     "pts": 62.0
+    }
+   },
+   "total": 843.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}
