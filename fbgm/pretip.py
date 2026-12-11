@@ -5,7 +5,7 @@ import datetime as dt
 import re
 
 from .config import BENCH, IR, POLICY, SLOT_NAMES
-from .fmt import inj
+from .fmt import espn_status, inj
 
 # Headlines about today's availability worth showing for a starter.
 TODAY_NEWS = re.compile(r"\b(?:out|inactive|scratch(?:ed)?|questionable|doubtful|game-time|probable|available|"
@@ -107,7 +107,8 @@ def dead_slots(lg, day, full):
 
 def returning_from_ir(lg, day):
     """IR-slot players ESPN no longer lists as OUT who have a game today: they probably need to leave IR."""
-    return [pl for pl in lg.roster() if pl.lineup_slot == IR and pl.availability > 0 and lg.plays(pl, day)
+    return [pl for pl in lg.roster() if pl.lineup_slot == IR and espn_status(pl) not in ("OUT", "INJURY_RESERVE", "SUSPENSION")
+            and lg.plays(pl, day)
             and not lg.locked(pl, day)]
 
 
@@ -139,7 +140,7 @@ def pretip(lg):
         lines.append(f"Optional pickup: {pl.name} ({SLOT_NAMES[slot]}) is {why} with no bench cover. +{fa.name} / "
                      f"-{drop.name} adds about {add:.0f} FP tonight (form {fa.form:.1f}, {tip_str(lg, fa, day)}{inj(fa)}).")
     for pl in ir_ready:
-        lines.append(f"Move {pl.name} off IR: ESPN lists him {pl.injury.replace('_', '-').title()} and he plays today "
+        lines.append(f"Move {pl.name} off IR: ESPN lists him {espn_status(pl).replace('_', '-').title()} and he plays today "
                      f"({tip_str(lg, pl, day)}); needs an open roster spot.")
     if risks:
         lines.append("Starters who might not play (check status before their tip):")

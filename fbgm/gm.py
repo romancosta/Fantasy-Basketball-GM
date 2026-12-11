@@ -6,7 +6,7 @@ import traceback
 
 from . import espn
 from .config import BENCH, CONFIG, IR, POLICY, SLOT_NAMES
-from .fmt import f1, inj, short_name
+from .fmt import espn_status, f1, inj, short_name
 from .model import League, fantasy_points
 
 
@@ -92,7 +92,7 @@ def cmd_lineup(lg, a, quiet_header=False):
     if bench_play:
         print("  Benched with a game (no better slot): " + ", ".join(p.name for p in bench_play))
     for pl in roster:
-        if pl.availability == 0 and pl.lineup_slot != IR and pl.ir_eligible and lg.ir_slots:
+        if espn_status(pl) in ("OUT", "INJURY_RESERVE") and pl.lineup_slot != IR and pl.ir_eligible and lg.ir_slots:
             ir_used = any(p.lineup_slot == IR for p in roster)
             if not ir_used:
                 print(f"  -> IR open: move {pl.name}{inj(pl)} to IR, freeing a roster spot for an add")

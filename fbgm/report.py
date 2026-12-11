@@ -6,7 +6,7 @@ import re
 
 from . import espn, health, lookahead, season, signals, tracking
 from .config import BENCH, CONFIG, DECIDED_LABEL, IR, OUTLOOK, POLICY, SLOT_NAMES
-from .fmt import inj, short_name, table
+from .fmt import espn_status, inj, short_name, table
 from .gm import (bench_calls, bench_str, days_str, gain_str, move_tag, next_day_str, plan_moves, pos, timing_str,
                  zone_tag)
 from .model import hungarian_max
@@ -145,6 +145,12 @@ def news_section(lg, me, opp):
     for tid, tag in ((me, "us"), (opp, "opp")):
         for p in sorted(lg.roster(tid), key=lambda p: -p.rate):
             if p.lineup_slot == IR or p.rate < POLICY["news_min_rate"]:
+                continue
+            o = getattr(p, "outlook", None)
+            if o and espn_status(p) in ("OUT", "INJURY_RESERVE", "DOUBTFUL"):
+                after = {"game": "active after" if o.get("rest") else "day-to-day after", "short": "day-to-day after",
+                         "until": "day-to-day after", "long": "treated as out", "season": "out"}[o["kind"]]
+                lines.append(f"- 🩹 **{p.name}** ({tag}): ESPN {espn_status(p).replace('_', '-').title()} · {o['note']}; {after}")
                 continue
             ruling = lg.game_ruling(p)
             if ruling:
@@ -288,7 +294,7 @@ def ir_section(lg):
             continue
         first = f"{it['first']:%a %b %-d}" if it["first"] else "no scheduled game left"
         if it["upgraded"]:
-            when = f"ESPN status is now {pl.injury}: activate-ready"
+            when = f"ESPN status is now {espn_status(pl)}: activate-ready"
         elif it["near"]:
             when = f"target return {it['kind']} {it['est']:%b %-d} ({it['days']}d)" if it["days"] > 0 else "return is here"
         else:

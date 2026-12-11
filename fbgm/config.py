@@ -95,6 +95,12 @@ POLICY = {
     "rest_seasons": 2,
     "rest_prior_games": 5,
     "rest_base": 0.05,
+    # Injury outlook (League.injury_outlook): ESPN's OUT also covers one-game rulings, so each flagged player's news decides.
+    # Injury news running back this many days (or more) without a return estimate reads as a long absence; season-ending
+    # news counts for this many days; free agents below this rate keep ESPN's flag (not worth the news lookups).
+    "injury_long_days": 10,
+    "injury_season_days": 120,
+    "injury_fa_min_rate": 30.0,
     # Report flags a coming leg at or above this chance to sit, and news from the last news_hours.
     "rest_flag": 0.15,
     "news_hours": 30,

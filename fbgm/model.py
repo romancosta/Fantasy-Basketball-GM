@@ -28,6 +28,9 @@ class Player:
         self.slots = set(p["eligibleSlots"]) - {BENCH, IR}
         self.ir_eligible = IR in p["eligibleSlots"]
         self.injury = p.get("injuryStatus") or "ACTIVE"
+        self.espn_injury = self.injury                 # ESPN's own flag; .injury may be softened by the injury outlook
+        self.out_until = None                          # first date he can play when the outlook gives a short/dated absence
+        self.outlook = None                            # League.injury_outlook result, for reports
         self.status = entry.get("status")              # ONTEAM / FREEAGENT / WAIVERS
         self.team_id = entry.get("onTeamId", 0)
         self.owned = p.get("ownership", {}).get("percentOwned", 0.0)
@@ -75,6 +78,26 @@ class Player:
         recent = self.last15_fpg if self.last15_fpg is not None else self.season_fpg
         return (self.season_fpg < POLICY["under_season_ratio"] * self.prior
                 and recent < POLICY["under_recent_ratio"] * self.prior)
+
+
+# A news headline about availability (injury in parentheses, or out/ruled/surgery/... wording), and one that names the game
+# he will miss ("ruled out for Thursday's game", "is listed as out for Wednesday's game", "inactive list for Friday's").
+INJURY_NEWS = re.compile(r"\([\w\s,/-]+\)|injur|\bout\b|ruled|surgery|sidelined|\bmiss|questionable|doubtful|inactive|"
+                         r"timetable|re-evaluat|torn|sprain|strain|fracture", re.I)
+GAME_OUT = re.compile(r"(?:ruled out|held out|will not play|won't play|sit out|is out|not play|night off|listed as out|"
+                      r"remains? out|out for|inactive list for|will miss|won't suit up|not suit up|unavailable for)"
+                      r"[^.]*?\b(mon|tues|wednes|thurs|fri|satur|sun)day", re.I)
+
+
+def tracking_estimate(item):
+    """Return-date estimate (date or None) from one news item, via the IR-watch parser."""
+    from .tracking import _estimate
+    return _estimate(item)["est"]
+
+
+def tracking_season(item):
+    from .tracking import SEASON_ENDING
+    return bool(SEASON_ENDING.search(f"{item.get('headline', '')} {item.get('story', '')}"))
 
 
 def _et_date(iso):
@@ -157,7 +180,7 @@ class League:
         self._schedule()
         self._sync_scoring_period()
         self._players()
-        self.apply_rest_rulings()
+        self.apply_injury_outlooks()
 
     def _sync_scoring_period(self):
         """ESPN's default view is of ITS current scoring period, which rolls over some hours after midnight ET. Before
@@ -446,26 +469,72 @@ class League:
                 cache[pl.id] = []
         return cache[pl.id]
 
+    @staticmethod
+    def item_ruling(item):
+        """(date, 'rest' | 'injury') when one news item rules the player out of a named game, else None."""
+        head = item.get("headline", "")
+        m = GAME_OUT.search(head)
+        if not m:
+            return None
+        text = f"{head} {item.get('story', '')}".lower()
+        injured = re.search(r"\([\w\s,/-]+\)", head) and not re.search(r"\((?:rest|maintenance)\)", head, re.I)
+        kind = ("rest" if not injured and re.search(r"back-to-back|\brest(?:ing)?\b|maintenance|night off|load management", text)
+                else "injury")
+        wd = ["mon", "tues", "wednes", "thurs", "fri", "satur", "sun"].index(m.group(1).lower())
+        when = _et_date(item["published"])
+        return next(when + dt.timedelta(days=i) for i in range(7) if (when + dt.timedelta(days=i)).weekday() == wd), kind
+
     def game_ruling(self, pl):
         """(date, 'rest' | 'injury') when pl's latest news rules him out of one specific upcoming game, else None.
         ESPN marks him OUT for that, which would otherwise zero his whole week."""
         if not hasattr(pl, "_ruling"):
             pl._ruling = None
             for item in self.news(pl)[:3]:
-                head = item.get("headline", "")
-                m = re.search(r"(?:ruled out|held out|will not play|won't play|sit out|is out|not play|night off)"
-                              r"[^.]*?\b(mon|tues|wednes|thurs|fri|satur|sun)day", head, re.I)
-                if not m:
+                r = self.item_ruling(item)
+                if not r:
                     continue
-                text = f"{head} {item.get('story', '')}".lower()
-                kind = "rest" if re.search(r"back-to-back|rest|maintenance|night off|load management", text) else "injury"
-                wd = ["mon", "tues", "wednes", "thurs", "fri", "satur", "sun"].index(m.group(1).lower())
-                when = _et_date(item["published"])
-                day = next(when + dt.timedelta(days=i) for i in range(7) if (when + dt.timedelta(days=i)).weekday() == wd)
-                if day >= self.today:
-                    pl._ruling = (day, kind)
+                if r[0] >= self.today:
+                    pl._ruling = r
                 break
         return pl._ruling
+
+    def injury_outlook(self, pl):
+        """How long a flagged player is really out, read from his latest news. ESPN shows OUT for a one-game ruling just as
+        for a long absence, so the flag alone says little. Returns None (no injury news: keep ESPN's status) or
+        {'kind', 'until', 'note'}: 'season' (out for the season), 'long' (no timeline, or an absence running
+        injury_long_days+: stays OUT), 'until' (a return estimate: out before `until`), 'game' (ruled out of one named game:
+        out that day only) or 'short' (OUT with no timeline and nothing pointing long: out for his next game only)."""
+        items = [n for n in self.news(pl)[:6] if INJURY_NEWS.search(n.get("headline", ""))]
+        if not items:
+            return None
+        recent = [n for n in items if (self.today - _et_date(n["published"])).days <= POLICY["injury_season_days"]]
+        if any(tracking_season(n) for n in recent):
+            return {"kind": "season", "until": None, "note": "out for the season"}
+        newest = items[0]
+        # Consecutive injury items stretching back injury_long_days or more: a long absence, whatever today's flag says.
+        span = (_et_date(newest["published"]) - _et_date(items[-1]["published"])).days
+        for item in items:
+            est = tracking_estimate(item)
+            if est:
+                if est > self.today:
+                    return {"kind": "until", "until": est, "note": f"back ~{est:%b %-d} ({item['headline'][:90]})"}
+                break                                   # a passed estimate: fall through to the latest ruling
+            r = self.item_ruling(item)
+            if r:
+                if span >= POLICY["injury_long_days"]:
+                    break
+                if r[0] >= self.today:
+                    return {"kind": "game", "until": r[0] + dt.timedelta(days=1), "rest": r[1] == "rest",
+                            "note": f"out {r[0]:%a} only ({r[1]})"}
+                break
+        if span >= POLICY["injury_long_days"] or self.long_term(pl):
+            return {"kind": "long", "until": None, "note": "no return timeline"}
+        if pl.espn_injury not in ("OUT", "INJURY_RESERVE"):
+            return None                                 # day-to-day/questionable without a ruling: ESPN's odds stand
+        nxt = self.next_game(pl)
+        if nxt is None:
+            return None
+        return {"kind": "short", "until": nxt + dt.timedelta(days=1), "note": f"out {nxt:%a} (no timeline; short-term)"}
 
     def long_term(self, pl):
         """Recent injury news points to an absence beyond a game or two (stat-line recaps are ignored)."""
@@ -475,21 +544,30 @@ class League:
         return bool(re.search(r"timetable|indefinitely|\bweeks?\b|surgery|\bmri\b|extended|re-evaluat|several games|"
                               r"multiple games|at least (?:a|one|two|three|four|five|\d+) (?:more )?(?:games|weeks)", text))
 
-    def apply_rest_rulings(self):
-        """A player OUT for one named game sits that day only: active on the others after a rest night,
-        day-to-day after an injury ruling."""
-        for pid in self.rest_watch():
-            pl = self.players[pid]
-            ruling = self.game_ruling(pl) if pl.injury in ("OUT", "DOUBTFUL", "QUESTIONABLE", "DAY_TO_DAY") else None
-            if ruling and ruling[1] == "injury" and self.long_term(pl):
-                pl._ruling = None   # "out for Wednesday's game" during a longer absence: keep ESPN's status
+    def apply_injury_outlooks(self):
+        """Replace ESPN's blanket OUT with each flagged player's real outlook (see injury_outlook): a one-game ruling or a
+        dated return sits him only until then (rest_chance = 1 on those days) and he is day-to-day after (active after a
+        rest night); a long, undated or season-ending absence keeps OUT. Covers every rostered player and the free agents
+        good enough to stream (rate injury_fa_min_rate+); everyone else keeps ESPN's flag."""
+        for pl in self.players.values():
+            if pl.espn_injury in ("ACTIVE", "NORMAL") or pl.injury == "SUSPENSION":
                 continue
-            if ruling:
-                pl.injury = "ACTIVE" if ruling[1] == "rest" else "DAY_TO_DAY"
+            if pl.status != "ONTEAM" and pl.rate < POLICY["injury_fa_min_rate"]:
+                continue
+            o = self.injury_outlook(pl)
+            pl.outlook = o
+            if not o or o["kind"] in ("season", "long"):
+                continue
+            pl.out_until = o["until"]
+            if pl.espn_injury in ("OUT", "INJURY_RESERVE") or o["kind"] == "game":
+                pl.injury = "ACTIVE" if o.get("rest") else "DAY_TO_DAY"
 
     def rest_chance(self, pl, day):
         """Chance pl sits `day`: 1 if news has him ruled out of that game, else his back-to-back habit for
-        that leg (0 if not a back-to-back or not tracked)."""
+        that leg (0 if not a back-to-back or not tracked). Days before an injury outlook's return date count as sat."""
+        until = getattr(pl, "out_until", None)
+        if until and day < until:
+            return 1.0
         if pl.id not in self.rest_watch():
             return 0.0
         ruling = self.game_ruling(pl)
