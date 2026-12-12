@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-12",
+ "me": 31,
+ "opp": 27,
+ "period": 8,
+ "teams": {
+  "27": {
+   "day": 304.5,
+   "players": {
+    "Deni Avdija": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 61.3,
+     "rest": 0.0
+    },
+    "Dyson Daniels": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.0,
+     "rest": 0.0
+    },
+    "Giannis Antetokounmpo": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 82.4,
+     "rest": 0.0
+    },
+    "Joel Embiid": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 63.3,
+     "rest": 0.0
+    },
+    "Yaxel Lendeborg": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 49.6,
+     "rest": 0.0
+    }
+   },
+   "week": 1535.4
+  },
+  "31": {
+   "day": 321.3,
+   "players": {
+    "Coby White": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 38.6,
+     "rest": 0.0
+    },
+    "Darryn Peterson": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 42.3,
+     "rest": 0.0
+    },
+    "Donovan Clingan": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 50.7,
+     "rest": 0.0
+    },
+    "Jamal Murray": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 58.6,
+     "rest": 0.0
+    },
+    "Josh Hart": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 37.4,
+     "rest": 0.0
+    },
+    "Kel'el Ware": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 39.3,
+     "rest": 0.0
+    },
+    "LeBron James": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 54.6,
+     "rest": 0.0
+    }
+   },
+   "week": 1452.3
+  }
+ },
+ "version": 2,
+ "win_prob": 0.28025
+}
