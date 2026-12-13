@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-12",
+ "final": false,
+ "period": 8,
+ "teams": {
+  "27": {
+   "day": 397.0,
+   "players": {
+    "Brandin Podziemski": {
+     "bench": false,
+     "pts": 61.0
+    },
+    "Deni Avdija": {
+     "bench": false,
+     "pts": 87.0
+    },
+    "Dyson Daniels": {
+     "bench": false,
+     "pts": 27.0
+    },
+    "Giannis Antetokounmpo": {
+     "bench": false,
+     "pts": 86.0
+    },
+    "Joel Embiid": {
+     "bench": false,
+     "pts": 62.0
+    },
+    "Yaxel Lendeborg": {
+     "bench": false,
+     "pts": 74.0
+    }
+   },
+   "total": 1340.0
+  },
+  "31": {
+   "day": 225.0,
+   "players": {
+    "Coby White": {
+     "bench": true,
+     "pts": 44.0
+    },
+    "Darryn Peterson": {
+     "bench": false,
+     "pts": 24.0
+    },
+    "Donovan Clingan": {
+     "bench": false,
+     "pts": 50.0
+    },
+    "Jamal Murray": {
+     "bench": false,
+     "pts": 70.0
+    },
+    "Josh Hart": {
+     "bench": true,
+     "pts": 17.0
+    },
+    "Kel'el Ware": {
+     "bench": false,
+     "pts": 42.0
+    },
+    "LeBron James": {
+     "bench": false,
+     "pts": 39.0
+    }
+   },
+   "total": 1068.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}

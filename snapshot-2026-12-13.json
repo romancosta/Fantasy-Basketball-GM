@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-13",
+ "me": 31,
+ "opp": 27,
+ "period": 8,
+ "teams": {
+  "27": {
+   "day": 278.1,
+   "players": {
+    "Danny Wolf": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 30.2,
+     "rest": 0.017
+    },
+    "Darius Acuff Jr.": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 51.3,
+     "rest": 0.0
+    },
+    "Immanuel Quickley": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 47.0,
+     "rest": 0.013
+    },
+    "Josh Giddey": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.4,
+     "rest": 0.017
+    },
+    "Julius Randle": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 50.6,
+     "rest": 0.057
+    },
+    "Kevin Durant": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 50.6,
+     "rest": 0.013
+    }
+   },
+   "week": 1618.1
+  },
+  "31": {
+   "day": 443.8,
+   "players": {
+    "Aday Mara": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 40.4,
+     "rest": 0.0
+    },
+    "Alperen Sengun": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 68.9,
+     "rest": 0.013
+    },
+    "Brandon Ingram": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.5,
+     "rest": 0.0
+    },
+    "Domantas Sabonis": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 59.9,
+     "rest": 0.0
+    },
+    "Isaiah Joe": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 29.5,
+     "rest": 0.015
+    },
+    "Matas Buzelis": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 37.0,
+     "rest": 0.011
+    },
+    "Michael Porter Jr.": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 41.9,
+     "rest": 0.15
+    },
+    "RJ Barrett": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.9,
+     "rest": 0.017
+    },
+    "Shai Gilgeous-Alexander": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 68.8,
+     "rest": 0.0
+    }
+   },
+   "week": 1511.8
+  }
+ },
+ "version": 2,
+ "win_prob": 0.14375
+}
