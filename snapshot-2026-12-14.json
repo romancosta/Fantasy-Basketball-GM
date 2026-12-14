@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-14",
+ "me": 31,
+ "opp": 5,
+ "period": 9,
+ "teams": {
+  "31": {
+   "day": 271.0,
+   "players": {
+    "Alperen Sengun": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 68.7,
+     "rest": 0.013
+    },
+    "Isaiah Joe": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 29.0,
+     "rest": 0.015
+    },
+    "LeBron James": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 54.0,
+     "rest": 0.0
+    },
+    "Matas Buzelis": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 35.5,
+     "rest": 0.057
+    },
+    "Michael Porter Jr.": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 42.2,
+     "rest": 0.15
+    },
+    "RJ Barrett": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 41.7,
+     "rest": 0.15
+    }
+   },
+   "week": 2002.6
+  },
+  "5": {
+   "day": 339.6,
+   "players": {
+    "Austin Reaves": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 53.0,
+     "rest": 0.0
+    },
+    "Brandon Miller": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 43.4,
+     "rest": 0.0
+    },
+    "Cade Cunningham": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    },
+    "Jayson Tatum": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 58.6,
+     "rest": 0.114
+    },
+    "Jeremiah Fears": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 41.4,
+     "rest": 0.01
+    },
+    "Lauri Markkanen": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.8,
+     "rest": 0.0
+    },
+    "Tyler Herro": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.5,
+     "rest": 0.0
+    },
+    "Zion Williamson": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 45.9,
+     "rest": 0.185
+    }
+   },
+   "week": 1802.9
+  }
+ },
+ "version": 2,
+ "win_prob": 0.76425
+}

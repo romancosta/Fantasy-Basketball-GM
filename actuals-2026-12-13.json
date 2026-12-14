@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-13",
+ "final": true,
+ "period": 8,
+ "teams": {
+  "27": {
+   "day": 306.0,
+   "players": {
+    "Danny Wolf": {
+     "bench": false,
+     "pts": 25.0
+    },
+    "Darius Acuff Jr.": {
+     "bench": false,
+     "pts": 72.0
+    },
+    "Immanuel Quickley": {
+     "bench": false,
+     "pts": 56.0
+    },
+    "Josh Giddey": {
+     "bench": false,
+     "pts": 37.0
+    },
+    "Julius Randle": {
+     "bench": false,
+     "pts": 55.0
+    },
+    "Kevin Durant": {
+     "bench": false,
+     "pts": 61.0
+    }
+   },
+   "total": 1649.0
+  },
+  "31": {
+   "day": 434.0,
+   "players": {
+    "Aday Mara": {
+     "bench": false,
+     "pts": 74.0
+    },
+    "Alperen Sengun": {
+     "bench": false,
+     "pts": 62.0
+    },
+    "Brandon Ingram": {
+     "bench": false,
+     "pts": 55.0
+    },
+    "Domantas Sabonis": {
+     "bench": false,
+     "pts": 27.0
+    },
+    "Isaiah Joe": {
+     "bench": false,
+     "pts": 17.0
+    },
+    "Matas Buzelis": {
+     "bench": false,
+     "pts": 44.0
+    },
+    "Michael Porter Jr.": {
+     "bench": false,
+     "pts": 59.0
+    },
+    "RJ Barrett": {
+     "bench": false,
+     "pts": 35.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "bench": false,
+     "pts": 61.0
+    }
+   },
+   "total": 1502.0
+  }
+ },
+ "version": 2,
+ "winner": 27
+}
