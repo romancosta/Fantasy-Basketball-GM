@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-14",
+ "final": false,
+ "period": 9,
+ "teams": {
+  "31": {
+   "day": 139.0,
+   "players": {
+    "Isaiah Joe": {
+     "bench": false,
+     "pts": 45.0
+    },
+    "LeBron James": {
+     "bench": false,
+     "pts": 36.0
+    },
+    "Matas Buzelis": {
+     "bench": false,
+     "pts": 34.0
+    },
+    "Michael Porter Jr.": {
+     "bench": false,
+     "pts": 24.0
+    }
+   },
+   "total": 139.0
+  },
+  "5": {
+   "day": 264.0,
+   "players": {
+    "Austin Reaves": {
+     "bench": false,
+     "pts": 73.0
+    },
+    "Brandon Miller": {
+     "bench": false,
+     "pts": 48.0
+    },
+    "Jeremiah Fears": {
+     "bench": false,
+     "pts": 28.0
+    },
+    "Lauri Markkanen": {
+     "bench": false,
+     "pts": 40.0
+    },
+    "Tyler Herro": {
+     "bench": false,
+     "pts": 17.0
+    },
+    "Zion Williamson": {
+     "bench": false,
+     "pts": 58.0
+    }
+   },
+   "total": 264.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}

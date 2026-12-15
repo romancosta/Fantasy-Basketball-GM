@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-15",
+ "me": 31,
+ "opp": 5,
+ "period": 9,
+ "teams": {
+  "31": {
+   "day": 171.2,
+   "players": {
+    "Devin Vassell": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 34.1,
+     "rest": 0.013
+    },
+    "Donovan Clingan": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 50.6,
+     "rest": 0.0
+    },
+    "Jamal Murray": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 58.9,
+     "rest": 0.0
+    },
+    "Scoot Henderson": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 27.6,
+     "rest": 0.0
+    }
+   },
+   "week": 1619.1
+  },
+  "5": {
+   "day": 24.7,
+   "players": {
+    "Dylan Harper": {
+     "avail": 0.6,
+     "lineup": true,
+     "proj": 24.7,
+     "rest": 0.06
+    }
+   },
+   "week": 1670.1
+  }
+ },
+ "version": 2,
+ "win_prob": 0.422
+}
