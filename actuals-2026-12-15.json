@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-15",
+ "final": false,
+ "period": 9,
+ "teams": {
+  "31": {
+   "day": 143.0,
+   "players": {
+    "Devin Vassell": {
+     "bench": false,
+     "pts": 30.0
+    },
+    "Donovan Clingan": {
+     "bench": false,
+     "pts": 46.0
+    },
+    "Jamal Murray": {
+     "bench": false,
+     "pts": 39.0
+    },
+    "Scoot Henderson": {
+     "bench": false,
+     "pts": 28.0
+    }
+   },
+   "total": 282.0
+  },
+  "5": {
+   "day": 0.0,
+   "players": {},
+   "total": 264.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}

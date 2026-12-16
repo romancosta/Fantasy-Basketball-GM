@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-16",
+ "me": 31,
+ "opp": 5,
+ "period": 9,
+ "teams": {
+  "31": {
+   "day": 348.4,
+   "players": {
+    "Aday Mara": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 42.1,
+     "rest": 0.0
+    },
+    "Alperen Sengun": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    },
+    "Brandon Ingram": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.9,
+     "rest": 0.0
+    },
+    "Devin Vassell": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 32.1,
+     "rest": 0.066
+    },
+    "Domantas Sabonis": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 58.8,
+     "rest": 0.0
+    },
+    "Michael Porter Jr.": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.8,
+     "rest": 0.0
+    },
+    "RJ Barrett": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 49.1,
+     "rest": 0.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 68.6,
+     "rest": 0.0
+    }
+   },
+   "week": 1647.9
+  },
+  "5": {
+   "day": 488.4,
+   "players": {
+    "Austin Reaves": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 53.7,
+     "rest": 0.0
+    },
+    "Brandon Miller": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 43.6,
+     "rest": 0.0
+    },
+    "Cade Cunningham": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    },
+    "Darius Garland": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 43.5,
+     "rest": 0.0
+    },
+    "Dylan Harper": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    },
+    "Ivica Zubac": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 46.5,
+     "rest": 0.017
+    },
+    "Jayson Tatum": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 66.1,
+     "rest": 0.0
+    },
+    "Jeremiah Fears": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 41.4,
+     "rest": 0.0
+    },
+    "Lauri Markkanen": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.3,
+     "rest": 0.0
+    },
+    "Tyler Herro": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 47.6,
+     "rest": 0.0
+    },
+    "Zach LaVine": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 41.3,
+     "rest": 0.0
+    },
+    "Zion Williamson": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 56.3,
+     "rest": 0.0
+    }
+   },
+   "week": 1724.8
+  }
+ },
+ "version": 2,
+ "win_prob": 0.367
+}
