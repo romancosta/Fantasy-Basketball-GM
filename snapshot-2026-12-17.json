@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-17",
+ "me": 31,
+ "opp": 5,
+ "period": 9,
+ "teams": {
+  "31": {
+   "day": 162.2,
+   "players": {
+    "Donovan Clingan": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 50.5,
+     "rest": 0.0
+    },
+    "Jamal Murray": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 58.3,
+     "rest": 0.0
+    },
+    "LeBron James": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 53.4,
+     "rest": 0.0
+    }
+   },
+   "week": 1844.2
+  },
+  "5": {
+   "day": 45.8,
+   "players": {
+    "Ivica Zubac": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 45.8,
+     "rest": 0.017
+    }
+   },
+   "week": 1859.4
+  }
+ },
+ "version": 2,
+ "win_prob": 0.4655
+}

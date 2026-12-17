@@ -1,0 +1,105 @@
+{
+ "date": "2026-12-16",
+ "final": false,
+ "period": 9,
+ "teams": {
+  "31": {
+   "day": 379.0,
+   "players": {
+    "Aday Mara": {
+     "bench": false,
+     "pts": 63.0
+    },
+    "Alperen Sengun": {
+     "bench": false,
+     "pts": 52.0
+    },
+    "Brandon Ingram": {
+     "bench": false,
+     "pts": 21.0
+    },
+    "Devin Vassell": {
+     "bench": false,
+     "pts": 33.0
+    },
+    "Domantas Sabonis": {
+     "bench": false,
+     "pts": 43.0
+    },
+    "Michael Porter Jr.": {
+     "bench": false,
+     "pts": 37.0
+    },
+    "Miles Bridges": {
+     "bench": false,
+     "pts": 32.0
+    },
+    "RJ Barrett": {
+     "bench": false,
+     "pts": 31.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "bench": false,
+     "pts": 67.0
+    }
+   },
+   "total": 661.0
+  },
+  "5": {
+   "day": 501.0,
+   "players": {
+    "Austin Reaves": {
+     "bench": false,
+     "pts": 85.0
+    },
+    "Brandon Miller": {
+     "bench": false,
+     "pts": 86.0
+    },
+    "Darius Garland": {
+     "bench": true,
+     "pts": 31.0
+    },
+    "Dylan Harper": {
+     "bench": false,
+     "pts": 43.0
+    },
+    "Ivica Zubac": {
+     "bench": false,
+     "pts": 27.0
+    },
+    "Jalen Duren": {
+     "bench": true,
+     "pts": 36.0
+    },
+    "Jayson Tatum": {
+     "bench": false,
+     "pts": 77.0
+    },
+    "Jeremiah Fears": {
+     "bench": false,
+     "pts": 38.0
+    },
+    "Lauri Markkanen": {
+     "bench": false,
+     "pts": 29.0
+    },
+    "Tyler Herro": {
+     "bench": false,
+     "pts": 25.0
+    },
+    "Zach LaVine": {
+     "bench": false,
+     "pts": 33.0
+    },
+    "Zion Williamson": {
+     "bench": false,
+     "pts": 58.0
+    }
+   },
+   "total": 765.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}
