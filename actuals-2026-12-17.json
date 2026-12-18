@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-17",
+ "final": false,
+ "period": 9,
+ "teams": {
+  "31": {
+   "day": 280.0,
+   "players": {
+    "Daniel Gafford": {
+     "bench": false,
+     "pts": 48.0
+    },
+    "Donovan Clingan": {
+     "bench": false,
+     "pts": 50.0
+    },
+    "Jamal Murray": {
+     "bench": false,
+     "pts": 86.0
+    },
+    "Jaylen Brown": {
+     "bench": false,
+     "pts": 16.0
+    },
+    "Kelly Oubre Jr.": {
+     "bench": false,
+     "pts": 22.0
+    },
+    "LeBron James": {
+     "bench": false,
+     "pts": 58.0
+    }
+   },
+   "total": 941.0
+  },
+  "5": {
+   "day": 57.0,
+   "players": {
+    "Ivica Zubac": {
+     "bench": false,
+     "pts": 57.0
+    }
+   },
+   "total": 822.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}
