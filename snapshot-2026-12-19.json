@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-19",
+ "me": 31,
+ "opp": 5,
+ "period": 9,
+ "teams": {
+  "31": {
+   "day": 191.3,
+   "players": {
+    "Daniel Gafford": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 36.8,
+     "rest": 0.0
+    },
+    "Donovan Clingan": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 50.5,
+     "rest": 0.0
+    },
+    "Ja Morant": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 44.8,
+     "rest": 0.0
+    },
+    "Jamal Murray": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 59.2,
+     "rest": 0.0
+    }
+   },
+   "week": 1884.1
+  },
+  "5": {
+   "day": 75.3,
+   "players": {
+    "Austin Reaves": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 49.0,
+     "rest": 0.125
+    },
+    "Brandon Miller": {
+     "avail": 0.6,
+     "lineup": true,
+     "proj": 26.3,
+     "rest": 0.014
+    }
+   },
+   "week": 1754.7
+  }
+ },
+ "version": 2,
+ "win_prob": 0.823
+}
