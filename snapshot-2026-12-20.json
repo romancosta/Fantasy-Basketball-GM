@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-20",
+ "me": 31,
+ "opp": 5,
+ "period": 9,
+ "teams": {
+  "31": {
+   "day": 311.9,
+   "players": {
+    "Alperen Sengun": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 69.0,
+     "rest": 0.0
+    },
+    "Brandon Ingram": {
+     "avail": 0.6,
+     "lineup": true,
+     "proj": 27.1,
+     "rest": 0.013
+    },
+    "Domantas Sabonis": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 57.8,
+     "rest": 0.025
+    },
+    "Michael Porter Jr.": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 41.4,
+     "rest": 0.15
+    },
+    "RJ Barrett": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.7,
+     "rest": 0.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 68.0,
+     "rest": 0.0
+    }
+   },
+   "week": 1889.9
+  },
+  "5": {
+   "day": 443.2,
+   "players": {
+    "Darius Garland": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 34.2,
+     "rest": 0.203
+    },
+    "Dylan Harper": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 41.5,
+     "rest": 0.06
+    },
+    "Ivica Zubac": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 46.2,
+     "rest": 0.016
+    },
+    "Jalen Duren": {
+     "avail": 0.6,
+     "lineup": true,
+     "proj": 31.1,
+     "rest": 0.0
+    },
+    "Jayson Tatum": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 67.2,
+     "rest": 0.0
+    },
+    "Jeremiah Fears": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 40.9,
+     "rest": 0.009
+    },
+    "Lauri Markkanen": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 46.7,
+     "rest": 0.0
+    },
+    "Tyler Herro": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 42.0,
+     "rest": 0.104
+    },
+    "Zach LaVine": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 40.0,
+     "rest": 0.023
+    },
+    "Zion Williamson": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 53.3,
+     "rest": 0.052
+    }
+   },
+   "week": 1794.2
+  }
+ },
+ "version": 2,
+ "win_prob": 0.801
+}

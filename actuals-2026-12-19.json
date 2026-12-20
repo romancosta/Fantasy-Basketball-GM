@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-19",
+ "final": false,
+ "period": 9,
+ "teams": {
+  "31": {
+   "day": 197.0,
+   "players": {
+    "Daniel Gafford": {
+     "bench": false,
+     "pts": 20.0
+    },
+    "Donovan Clingan": {
+     "bench": false,
+     "pts": 33.0
+    },
+    "Ja Morant": {
+     "bench": false,
+     "pts": 63.0
+    },
+    "Jamal Murray": {
+     "bench": false,
+     "pts": 81.0
+    }
+   },
+   "total": 1578.0
+  },
+  "5": {
+   "day": 100.0,
+   "players": {
+    "Austin Reaves": {
+     "bench": false,
+     "pts": 60.0
+    },
+    "Brandon Miller": {
+     "bench": false,
+     "pts": 40.0
+    }
+   },
+   "total": 1351.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}
