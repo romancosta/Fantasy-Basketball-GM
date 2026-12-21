@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-21",
+ "me": 31,
+ "opp": 1,
+ "period": 10,
+ "teams": {
+  "1": {
+   "day": 221.6,
+   "players": {
+    "Andrew Nembhard": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 26.9,
+     "rest": 0.309
+    },
+    "Bam Adebayo": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 60.2,
+     "rest": 0.011
+    },
+    "Cedric Coward": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 41.7,
+     "rest": 0.125
+    },
+    "Moussa Diabate": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 44.8,
+     "rest": 0.0
+    },
+    "Stephon Castle": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.0,
+     "rest": 0.06
+    },
+    "Tyrese Haliburton": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    }
+   },
+   "week": 1355.2
+  },
+  "31": {
+   "day": 396.2,
+   "players": {
+    "Brandon Ingram": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 40.2,
+     "rest": 0.118
+    },
+    "Domantas Sabonis": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 52.3,
+     "rest": 0.125
+    },
+    "Donovan Clingan": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 50.0,
+     "rest": 0.0
+    },
+    "Ja Morant": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 45.7,
+     "rest": 0.0
+    },
+    "Jamal Murray": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 59.8,
+     "rest": 0.0
+    },
+    "Jaylen Brown": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 53.2,
+     "rest": 0.0
+    },
+    "LeBron James": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 53.5,
+     "rest": 0.0
+    },
+    "Michael Porter Jr.": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 41.5,
+     "rest": 0.15
+    }
+   },
+   "week": 2039.8
+  }
+ },
+ "version": 2,
+ "win_prob": 0.99325
+}
