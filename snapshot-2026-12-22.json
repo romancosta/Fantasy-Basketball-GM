@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-22",
+ "me": 31,
+ "opp": 1,
+ "period": 10,
+ "teams": {
+  "1": {
+   "day": 40.5,
+   "players": {
+    "Isaiah Hartenstein": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 40.5,
+     "rest": 0.069
+    },
+    "Scottie Barnes": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    }
+   },
+   "week": 1334.0
+  },
+  "31": {
+   "day": 141.8,
+   "players": {
+    "Daniel Gafford": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 33.5,
+     "rest": 0.078
+    },
+    "RJ Barrett": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.0,
+     "rest": 0.016
+    },
+    "Shai Gilgeous-Alexander": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 60.4,
+     "rest": 0.118
+    }
+   },
+   "week": 1935.9
+  }
+ },
+ "version": 2,
+ "win_prob": 0.989
+}

@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-21",
+ "final": false,
+ "period": 10,
+ "teams": {
+  "1": {
+   "day": 200.0,
+   "players": {
+    "Andrew Nembhard": {
+     "bench": false,
+     "pts": 38.0
+    },
+    "Bam Adebayo": {
+     "bench": false,
+     "pts": 59.0
+    },
+    "Cedric Coward": {
+     "bench": false,
+     "pts": 52.0
+    },
+    "Moussa Diabate": {
+     "bench": true,
+     "pts": 30.0
+    },
+    "Stephon Castle": {
+     "bench": false,
+     "pts": 51.0
+    }
+   },
+   "total": 200.0
+  },
+  "31": {
+   "day": 316.0,
+   "players": {
+    "Brandon Ingram": {
+     "bench": false,
+     "pts": 14.0
+    },
+    "Domantas Sabonis": {
+     "bench": false,
+     "pts": 36.0
+    },
+    "Donovan Clingan": {
+     "bench": false,
+     "pts": 42.0
+    },
+    "Ja Morant": {
+     "bench": false,
+     "pts": 26.0
+    },
+    "Jamal Murray": {
+     "bench": false,
+     "pts": 37.0
+    },
+    "Jaylen Brown": {
+     "bench": false,
+     "pts": 55.0
+    },
+    "LeBron James": {
+     "bench": false,
+     "pts": 57.0
+    },
+    "Michael Porter Jr.": {
+     "bench": false,
+     "pts": 49.0
+    }
+   },
+   "total": 316.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}
