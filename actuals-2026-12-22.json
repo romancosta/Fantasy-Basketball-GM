@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-22",
+ "final": false,
+ "period": 10,
+ "teams": {
+  "1": {
+   "day": 58.0,
+   "players": {
+    "Isaiah Hartenstein": {
+     "bench": false,
+     "pts": 58.0
+    }
+   },
+   "total": 256.0
+  },
+  "31": {
+   "day": 237.0,
+   "players": {
+    "Brandin Podziemski": {
+     "bench": false,
+     "pts": 79.0
+    },
+    "Daniel Gafford": {
+     "bench": false,
+     "pts": 64.0
+    },
+    "RJ Barrett": {
+     "bench": false,
+     "pts": 26.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "bench": false,
+     "pts": 68.0
+    }
+   },
+   "total": 553.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}

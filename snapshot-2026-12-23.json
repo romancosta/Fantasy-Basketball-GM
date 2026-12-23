@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-23",
+ "me": 31,
+ "opp": 1,
+ "period": 10,
+ "teams": {
+  "1": {
+   "day": 304.9,
+   "players": {
+    "Andrew Nembhard": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 38.9,
+     "rest": 0.0
+    },
+    "Bam Adebayo": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 60.8,
+     "rest": 0.0
+    },
+    "Cedric Coward": {
+     "avail": 0.6,
+     "lineup": true,
+     "proj": 28.6,
+     "rest": 0.0
+    },
+    "Isaiah Hartenstein": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 31.1,
+     "rest": 0.292
+    },
+    "Jabari Smith Jr.": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    },
+    "Keyonte George": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 49.5,
+     "rest": 0.0
+    },
+    "Paul George": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 44.9,
+     "rest": 0.0
+    },
+    "Scottie Barnes": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    },
+    "Stephon Castle": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 51.0,
+     "rest": 0.0
+    },
+    "Tyrese Haliburton": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    }
+   },
+   "week": 1145.7
+  },
+  "31": {
+   "day": 507.4,
+   "players": {
+    "Alperen Sengun": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 69.5,
+     "rest": 0.0
+    },
+    "Brandin Podziemski": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 41.5,
+     "rest": 0.011
+    },
+    "Brandon Ingram": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 44.0,
+     "rest": 0.0
+    },
+    "Daniel Gafford": {
+     "avail": 1.0,
+     "lineup": false,
+     "proj": 31.9,
+     "rest": 0.141
+    },
+    "Domantas Sabonis": {
+     "avail": 0.6,
+     "lineup": true,
+     "proj": 35.5,
+     "rest": 0.0
+    },
+    "Donovan Clingan": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 49.9,
+     "rest": 0.0
+    },
+    "Jamal Murray": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 59.2,
+     "rest": 0.0
+    },
+    "Jaylen Brown": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 53.3,
+     "rest": 0.0
+    },
+    "LeBron James": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    },
+    "Michael Porter Jr.": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.9,
+     "rest": 0.0
+    },
+    "RJ Barrett": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 38.2,
+     "rest": 0.203
+    },
+    "Shai Gilgeous-Alexander": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 67.6,
+     "rest": 0.013
+    }
+   },
+   "week": 1987.3
+  }
+ },
+ "version": 2,
+ "win_prob": 1.0
+}
