@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-23",
+ "final": false,
+ "period": 10,
+ "teams": {
+  "1": {
+   "day": 338.0,
+   "players": {
+    "Andrew Nembhard": {
+     "bench": false,
+     "pts": 40.0
+    },
+    "Bam Adebayo": {
+     "bench": false,
+     "pts": 33.0
+    },
+    "Cedric Coward": {
+     "bench": false,
+     "pts": 49.0
+    },
+    "Isaiah Hartenstein": {
+     "bench": false,
+     "pts": 63.0
+    },
+    "Keyonte George": {
+     "bench": false,
+     "pts": 78.0
+    },
+    "Paul George": {
+     "bench": false,
+     "pts": 40.0
+    },
+    "Stephon Castle": {
+     "bench": false,
+     "pts": 35.0
+    }
+   },
+   "total": 594.0
+  },
+  "31": {
+   "day": 430.0,
+   "players": {
+    "Alperen Sengun": {
+     "bench": false,
+     "pts": 78.0
+    },
+    "Brandin Podziemski": {
+     "bench": true,
+     "pts": 44.0
+    },
+    "Brandon Ingram": {
+     "bench": false,
+     "pts": 28.0
+    },
+    "Daniel Gafford": {
+     "bench": true,
+     "pts": 40.0
+    },
+    "Domantas Sabonis": {
+     "bench": false,
+     "pts": 39.0
+    },
+    "Donovan Clingan": {
+     "bench": false,
+     "pts": 34.0
+    },
+    "Jamal Murray": {
+     "bench": false,
+     "pts": 80.0
+    },
+    "Jaylen Brown": {
+     "bench": false,
+     "pts": 54.0
+    },
+    "Michael Porter Jr.": {
+     "bench": false,
+     "pts": 38.0
+    },
+    "RJ Barrett": {
+     "bench": false,
+     "pts": 34.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "bench": false,
+     "pts": 45.0
+    }
+   },
+   "total": 983.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}
