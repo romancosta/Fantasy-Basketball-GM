@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-25",
+ "me": 31,
+ "opp": 1,
+ "period": 10,
+ "teams": {
+  "1": {
+   "day": 199.9,
+   "players": {
+    "Bam Adebayo": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 60.1,
+     "rest": 0.0
+    },
+    "Isaiah Hartenstein": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 44.5,
+     "rest": 0.0
+    },
+    "Paul George": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 44.7,
+     "rest": 0.0
+    },
+    "Stephon Castle": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 50.6,
+     "rest": 0.0
+    }
+   },
+   "week": 1186.7
+  },
+  "31": {
+   "day": 255.1,
+   "players": {
+    "Brandin Podziemski": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 42.0,
+     "rest": 0.0
+    },
+    "Jamal Murray": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 59.8,
+     "rest": 0.0
+    },
+    "Jaylen Brown": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 53.3,
+     "rest": 0.0
+    },
+    "LeBron James": {
+     "avail": 0.6,
+     "lineup": true,
+     "proj": 32.2,
+     "rest": 0.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 67.8,
+     "rest": 0.0
+    }
+   },
+   "week": 1930.5
+  }
+ },
+ "version": 2,
+ "win_prob": 1.0
+}
