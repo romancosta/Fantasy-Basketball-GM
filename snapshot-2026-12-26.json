@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-26",
+ "me": 31,
+ "opp": 1,
+ "period": 10,
+ "teams": {
+  "1": {
+   "day": 120.6,
+   "players": {
+    "Andrew Nembhard": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 36.2,
+     "rest": 0.069
+    },
+    "Cedric Coward": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 39.6,
+     "rest": 0.171
+    },
+    "Keyonte George": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 44.9,
+     "rest": 0.107
+    },
+    "Scottie Barnes": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    },
+    "Tyrese Haliburton": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    }
+   },
+   "week": 1097.2
+  },
+  "31": {
+   "day": 224.7,
+   "players": {
+    "Brandon Ingram": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 42.7,
+     "rest": 0.013
+    },
+    "Daniel Gafford": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 37.2,
+     "rest": 0.0
+    },
+    "Donovan Clingan": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.9,
+     "rest": 0.012
+    },
+    "Michael Porter Jr.": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.6,
+     "rest": 0.0
+    },
+    "RJ Barrett": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 47.4,
+     "rest": 0.0
+    }
+   },
+   "week": 2000.4
+  }
+ },
+ "version": 2,
+ "win_prob": 1.0
+}

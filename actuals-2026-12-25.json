@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-25",
+ "final": false,
+ "period": 10,
+ "teams": {
+  "1": {
+   "day": 112.0,
+   "players": {
+    "Bam Adebayo": {
+     "bench": false,
+     "pts": 31.0
+    },
+    "Isaiah Hartenstein": {
+     "bench": false,
+     "pts": 42.0
+    },
+    "Paul George": {
+     "bench": false,
+     "pts": 16.0
+    },
+    "Stephon Castle": {
+     "bench": false,
+     "pts": 23.0
+    }
+   },
+   "total": 706.0
+  },
+  "31": {
+   "day": 303.0,
+   "players": {
+    "Brandin Podziemski": {
+     "bench": false,
+     "pts": 46.0
+    },
+    "Jamal Murray": {
+     "bench": false,
+     "pts": 65.0
+    },
+    "Jaylen Brown": {
+     "bench": false,
+     "pts": 32.0
+    },
+    "LeBron James": {
+     "bench": false,
+     "pts": 76.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "bench": false,
+     "pts": 84.0
+    }
+   },
+   "total": 1286.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}
