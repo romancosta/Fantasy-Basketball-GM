@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-26",
+ "final": false,
+ "period": 10,
+ "teams": {
+  "1": {
+   "day": 120.0,
+   "players": {
+    "Andrew Nembhard": {
+     "bench": false,
+     "pts": 38.0
+    },
+    "Cedric Coward": {
+     "bench": false,
+     "pts": 43.0
+    },
+    "Keyonte George": {
+     "bench": false,
+     "pts": 39.0
+    }
+   },
+   "total": 826.0
+  },
+  "31": {
+   "day": 272.0,
+   "players": {
+    "Brandon Ingram": {
+     "bench": false,
+     "pts": 28.0
+    },
+    "Daniel Gafford": {
+     "bench": false,
+     "pts": 34.0
+    },
+    "Donovan Clingan": {
+     "bench": false,
+     "pts": 84.0
+    },
+    "Michael Porter Jr.": {
+     "bench": false,
+     "pts": 57.0
+    },
+    "RJ Barrett": {
+     "bench": false,
+     "pts": 69.0
+    }
+   },
+   "total": 1558.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}
