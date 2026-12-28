@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-28",
+ "me": 31,
+ "opp": 32,
+ "period": 11,
+ "teams": {
+  "31": {
+   "day": 189.0,
+   "players": {
+    "Brandin Podziemski": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 41.6,
+     "rest": 0.01
+    },
+    "Jamal Murray": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 50.4,
+     "rest": 0.163
+    },
+    "Michael Porter Jr.": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.8,
+     "rest": 0.0
+    },
+    "RJ Barrett": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.2,
+     "rest": 0.0
+    }
+   },
+   "week": 1766.1
+  },
+  "32": {
+   "day": 56.4,
+   "players": {
+    "DeMar DeRozan": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    },
+    "Devin Booker": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 56.4,
+     "rest": 0.0
+    },
+    "Kawhi Leonard": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    },
+    "Stephen Curry": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    }
+   },
+   "week": 1360.1
+  }
+ },
+ "version": 2,
+ "win_prob": 0.90475
+}
