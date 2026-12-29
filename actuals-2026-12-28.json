@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-28",
+ "final": false,
+ "period": 11,
+ "teams": {
+  "31": {
+   "day": 154.0,
+   "players": {
+    "Brandin Podziemski": {
+     "bench": false,
+     "pts": 23.0
+    },
+    "Jamal Murray": {
+     "bench": false,
+     "pts": 63.0
+    },
+    "Michael Porter Jr.": {
+     "bench": false,
+     "pts": 16.0
+    },
+    "RJ Barrett": {
+     "bench": false,
+     "pts": 52.0
+    }
+   },
+   "total": 154.0
+  },
+  "32": {
+   "day": 57.0,
+   "players": {
+    "Devin Booker": {
+     "bench": false,
+     "pts": 57.0
+    }
+   },
+   "total": 57.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}
