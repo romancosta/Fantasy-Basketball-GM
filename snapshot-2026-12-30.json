@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-30",
+ "me": 31,
+ "opp": 32,
+ "period": 11,
+ "teams": {
+  "31": {
+   "day": 260.8,
+   "players": {
+    "Alperen Sengun": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 66.4,
+     "rest": 0.062
+    },
+    "Brandin Podziemski": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 41.6,
+     "rest": 0.0
+    },
+    "Jaylen Brown": {
+     "avail": 0.6,
+     "lineup": true,
+     "proj": 25.3,
+     "rest": 0.191
+    },
+    "LeBron James": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 38.1,
+     "rest": 0.309
+    },
+    "Michael Porter Jr.": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 41.2,
+     "rest": 0.141
+    },
+    "RJ Barrett": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 48.3,
+     "rest": 0.0
+    }
+   },
+   "week": 1987.4
+  },
+  "32": {
+   "day": 147.5,
+   "players": {
+    "Devin Booker": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 55.8,
+     "rest": 0.011
+    },
+    "Karl-Anthony Towns": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 59.0,
+     "rest": 0.163
+    },
+    "Mikal Bridges": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 32.8,
+     "rest": 0.011
+    },
+    "Stephen Curry": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    }
+   },
+   "week": 1588.6
+  }
+ },
+ "version": 2,
+ "win_prob": 0.9465
+}

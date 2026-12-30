@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-29",
+ "final": false,
+ "period": 11,
+ "teams": {
+  "31": {
+   "day": 409.0,
+   "players": {
+    "Alperen Sengun": {
+     "bench": false,
+     "pts": 66.0
+    },
+    "Brandon Ingram": {
+     "bench": false,
+     "pts": 52.0
+    },
+    "Domantas Sabonis": {
+     "bench": false,
+     "pts": 32.0
+    },
+    "Donovan Clingan": {
+     "bench": false,
+     "pts": 64.0
+    },
+    "Ja Morant": {
+     "bench": false,
+     "pts": 26.0
+    },
+    "LeBron James": {
+     "bench": false,
+     "pts": 81.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "bench": false,
+     "pts": 88.0
+    }
+   },
+   "total": 563.0
+  },
+  "32": {
+   "day": 318.0,
+   "players": {
+    "Aaron Gordon": {
+     "bench": false,
+     "pts": 60.0
+    },
+    "CJ McCollum": {
+     "bench": false,
+     "pts": 7.0
+    },
+    "Luka Doncic": {
+     "bench": false,
+     "pts": 95.0
+    },
+    "Naz Reid": {
+     "bench": false,
+     "pts": 69.0
+    },
+    "Nickeil Alexander-Walker": {
+     "bench": false,
+     "pts": 60.0
+    },
+    "Wendell Carter Jr.": {
+     "bench": false,
+     "pts": 27.0
+    }
+   },
+   "total": 375.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}
