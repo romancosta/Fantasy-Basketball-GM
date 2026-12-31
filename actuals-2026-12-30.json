@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-30",
+ "final": false,
+ "period": 11,
+ "teams": {
+  "31": {
+   "day": 263.0,
+   "players": {
+    "Alperen Sengun": {
+     "bench": false,
+     "pts": 63.0
+    },
+    "Brandin Podziemski": {
+     "bench": false,
+     "pts": 52.0
+    },
+    "Jaylen Brown": {
+     "bench": false,
+     "pts": 76.0
+    },
+    "RJ Barrett": {
+     "bench": false,
+     "pts": 72.0
+    }
+   },
+   "total": 826.0
+  },
+  "32": {
+   "day": 161.0,
+   "players": {
+    "Devin Booker": {
+     "bench": false,
+     "pts": 57.0
+    },
+    "Karl-Anthony Towns": {
+     "bench": false,
+     "pts": 83.0
+    },
+    "Mikal Bridges": {
+     "bench": false,
+     "pts": 21.0
+    }
+   },
+   "total": 536.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}

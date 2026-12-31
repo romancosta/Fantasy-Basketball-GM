@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-31",
+ "me": 31,
+ "opp": 32,
+ "period": 11,
+ "teams": {
+  "31": {
+   "day": 254.8,
+   "players": {
+    "Brandon Ingram": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 42.4,
+     "rest": 0.012
+    },
+    "Domantas Sabonis": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 58.6,
+     "rest": 0.0
+    },
+    "Jamal Murray": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 60.3,
+     "rest": 0.0
+    },
+    "Michael Porter Jr.": {
+     "avail": 0.6,
+     "lineup": true,
+     "proj": 24.7,
+     "rest": 0.141
+    },
+    "Shai Gilgeous-Alexander": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 68.8,
+     "rest": 0.0
+    }
+   },
+   "week": 1938.1
+  },
+  "32": {
+   "day": 434.2,
+   "players": {
+    "Aaron Gordon": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 35.0,
+     "rest": 0.019
+    },
+    "CJ McCollum": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 36.6,
+     "rest": 0.0
+    },
+    "Devin Booker": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 53.4,
+     "rest": 0.054
+    },
+    "Karl-Anthony Towns": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 66.3,
+     "rest": 0.062
+    },
+    "Luka Doncic": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 81.0,
+     "rest": 0.0
+    },
+    "Mikal Bridges": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 32.5,
+     "rest": 0.011
+    },
+    "Naz Reid": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 47.5,
+     "rest": 0.0
+    },
+    "Nickeil Alexander-Walker": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 44.2,
+     "rest": 0.0
+    },
+    "Wendell Carter Jr.": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 37.8,
+     "rest": 0.054
+    }
+   },
+   "week": 1602.1
+  }
+ },
+ "version": 2,
+ "win_prob": 0.9365
+}
