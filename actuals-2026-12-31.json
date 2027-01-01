@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-31",
+ "final": false,
+ "period": 11,
+ "teams": {
+  "31": {
+   "day": 207.0,
+   "players": {
+    "Brandon Ingram": {
+     "bench": false,
+     "pts": 27.0
+    },
+    "Domantas Sabonis": {
+     "bench": false,
+     "pts": 34.0
+    },
+    "Jamal Murray": {
+     "bench": false,
+     "pts": 66.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "bench": false,
+     "pts": 80.0
+    }
+   },
+   "total": 1033.0
+  },
+  "32": {
+   "day": 506.0,
+   "players": {
+    "Aaron Gordon": {
+     "bench": false,
+     "pts": 28.0
+    },
+    "CJ McCollum": {
+     "bench": false,
+     "pts": 26.0
+    },
+    "Devin Booker": {
+     "bench": false,
+     "pts": 86.0
+    },
+    "Karl-Anthony Towns": {
+     "bench": false,
+     "pts": 93.0
+    },
+    "Luka Doncic": {
+     "bench": false,
+     "pts": 92.0
+    },
+    "Mikal Bridges": {
+     "bench": false,
+     "pts": 26.0
+    },
+    "Naz Reid": {
+     "bench": false,
+     "pts": 43.0
+    },
+    "Nickeil Alexander-Walker": {
+     "bench": false,
+     "pts": 75.0
+    },
+    "Wendell Carter Jr.": {
+     "bench": false,
+     "pts": 37.0
+    }
+   },
+   "total": 1042.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}

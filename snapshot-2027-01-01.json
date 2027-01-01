@@ -1,0 +1,64 @@
+{
+ "date": "2027-01-01",
+ "me": 31,
+ "opp": 32,
+ "period": 11,
+ "teams": {
+  "31": {
+   "day": 263.3,
+   "players": {
+    "Alperen Sengun": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 70.6,
+     "rest": 0.0
+    },
+    "Brandon Ingram": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 35.7,
+     "rest": 0.155
+    },
+    "Jaylen Brown": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 52.9,
+     "rest": 0.0
+    },
+    "LeBron James": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 55.2,
+     "rest": 0.0
+    },
+    "RJ Barrett": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 49.0,
+     "rest": 0.0
+    }
+   },
+   "week": 1885.7
+  },
+  "32": {
+   "day": 56.1,
+   "players": {
+    "Aaron Gordon": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 18.4,
+     "rest": 0.481
+    },
+    "Wendell Carter Jr.": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 37.7,
+     "rest": 0.054
+    }
+   },
+   "week": 1675.2
+  }
+ },
+ "version": 2,
+ "win_prob": 0.87425
+}
