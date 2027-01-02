@@ -1,0 +1,112 @@
+{
+ "date": "2027-01-02",
+ "me": 31,
+ "opp": 32,
+ "period": 11,
+ "teams": {
+  "31": {
+   "day": 256.9,
+   "players": {
+    "Brandin Podziemski": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 0.0,
+     "rest": 1.0
+    },
+    "Domantas Sabonis": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 56.6,
+     "rest": 0.023
+    },
+    "Donovan Clingan": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 50.5,
+     "rest": 0.0
+    },
+    "Ja Morant": {
+     "avail": 0.6,
+     "lineup": false,
+     "proj": 27.1,
+     "rest": 0.0
+    },
+    "Jamal Murray": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 59.7,
+     "rest": 0.012
+    },
+    "Michael Porter Jr.": {
+     "avail": 0.6,
+     "lineup": true,
+     "proj": 28.8,
+     "rest": 0.0
+    },
+    "Shai Gilgeous-Alexander": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 61.3,
+     "rest": 0.113
+    }
+   },
+   "week": 1877.0
+  },
+  "32": {
+   "day": 389.0,
+   "players": {
+    "CJ McCollum": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 36.1,
+     "rest": 0.0
+    },
+    "Devin Booker": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 57.2,
+     "rest": 0.0
+    },
+    "Karl-Anthony Towns": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 71.3,
+     "rest": 0.0
+    },
+    "Luka Doncic": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 68.1,
+     "rest": 0.163
+    },
+    "Mikal Bridges": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 32.7,
+     "rest": 0.0
+    },
+    "Naz Reid": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 44.6,
+     "rest": 0.06
+    },
+    "Nickeil Alexander-Walker": {
+     "avail": 1.0,
+     "lineup": true,
+     "proj": 44.9,
+     "rest": 0.0
+    },
+    "Stephen Curry": {
+     "avail": 0.6,
+     "lineup": true,
+     "proj": 34.2,
+     "rest": 0.0
+    }
+   },
+   "week": 1705.3
+  }
+ },
+ "version": 2,
+ "win_prob": 0.857
+}

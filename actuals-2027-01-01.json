@@ -1,0 +1,49 @@
+{
+ "date": "2027-01-01",
+ "final": false,
+ "period": 11,
+ "teams": {
+  "31": {
+   "day": 256.0,
+   "players": {
+    "Alperen Sengun": {
+     "bench": false,
+     "pts": 50.0
+    },
+    "Brandon Ingram": {
+     "bench": false,
+     "pts": 12.0
+    },
+    "Jaylen Brown": {
+     "bench": false,
+     "pts": 57.0
+    },
+    "LeBron James": {
+     "bench": false,
+     "pts": 77.0
+    },
+    "RJ Barrett": {
+     "bench": false,
+     "pts": 60.0
+    }
+   },
+   "total": 1289.0
+  },
+  "32": {
+   "day": 86.0,
+   "players": {
+    "Aaron Gordon": {
+     "bench": false,
+     "pts": 35.0
+    },
+    "Wendell Carter Jr.": {
+     "bench": false,
+     "pts": 51.0
+    }
+   },
+   "total": 1128.0
+  }
+ },
+ "version": 2,
+ "winner": null
+}
